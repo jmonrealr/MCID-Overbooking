@@ -1,0 +1,753 @@
+antecedente,consecuente,n_antecedente,soporte,soporte_antecedente,soporte_consecuente,confianza,elevacion
+clase=PB-plus & hist=alto & lead=31-90d,RES=cambio,3,0.00234,0.00324,0.07346,0.722222,9.831503
+clase=PB-top & dia=lun_vie & hist=alto,RES=cambio,3,0.00224,0.00346,0.07346,0.647399,8.812944
+clase=PB-top & hist=alto & temp=baja,RES=cambio,3,0.00234,0.00376,0.07346,0.62234,8.471827
+clase=PB-plus & hist=alto & nivel=Azul,RES=cambio,3,0.00246,0.004,0.07346,0.615,8.371903
+clase=PB-plus & lead=31-90d & temp=baja,RES=cambio,3,0.00256,0.00418,0.07346,0.61244,8.337057
+clase=PB-plus & dia=lun_vie & lead=31-90d,RES=cambio,3,0.00222,0.00366,0.07346,0.606557,8.256975
+clase=PB-plus & dia=lun_vie & hist=alto,RES=cambio,3,0.00346,0.00578,0.07346,0.598616,8.148869
+clase=PB-plus & dia=lun_vie & hist=alto & lead=8-30d,RES=cambio,4,0.00218,0.00366,0.07346,0.595628,8.108201
+clase=PB-top & franja=tarde & hist=alto,RES=cambio,3,0.00206,0.0035,0.07346,0.588571,8.012135
+hist=alto & nivel=Platino,RES=cambio,2,0.00332,0.00566,0.07346,0.586572,7.984923
+hist=alto & millas=altas & nivel=Platino,RES=cambio,3,0.00332,0.00566,0.07346,0.586572,7.984923
+clase=PB-top & lead=31-90d & millas=altas,RES=cambio,3,0.00232,0.00396,0.07346,0.585859,7.975205
+clase=PB-plus & lead=31-90d & nivel=Oro,RES=cambio,3,0.00252,0.00438,0.07346,0.575342,7.832051
+lead=31-90d & nivel=Oro,RES=cambio,2,0.00326,0.00568,0.07346,0.573944,7.813009
+lead=31-90d & millas=altas & nivel=Oro,RES=cambio,3,0.00306,0.00536,0.07346,0.570896,7.771515
+clase=PB-plus & hist=alto & millas=medias,RES=cambio,3,0.00206,0.00362,0.07346,0.569061,7.746539
+clase=PB-plus & lead=31-90d & millas=altas & nivel=Oro,RES=cambio,4,0.00234,0.00412,0.07346,0.567961,7.73157
+clase=PB-top & hist=alto & nivel=Platino,RES=cambio,3,0.00268,0.00474,0.07346,0.565401,7.696717
+clase=PB-top & hist=alto & millas=altas & nivel=Platino,RES=cambio,4,0.00268,0.00474,0.07346,0.565401,7.696717
+clase=PB-plus & franja=tarde & lead=31-90d,RES=cambio,3,0.00216,0.00384,0.07346,0.5625,7.657228
+clase=PB-plus & franja=tarde & hist=alto,RES=cambio,3,0.00348,0.0062,0.07346,0.56129,7.640761
+hist=alto & lead=8-30d & nivel=Platino,RES=cambio,3,0.00222,0.00396,0.07346,0.560606,7.631447
+hist=alto & lead=8-30d & millas=altas & nivel=Platino,RES=cambio,4,0.00222,0.00396,0.07346,0.560606,7.631447
+clase=PB-top & hist=alto & millas=altas,RES=cambio,3,0.00426,0.0076,0.07346,0.560526,7.630361
+clase=PB-plus & lead=31-90d & millas=altas,RES=cambio,3,0.00382,0.00686,0.07346,0.556851,7.580334
+clase=PB-plus & franja=tarde & hist=alto & temp=alta,RES=cambio,4,0.00228,0.0041,0.07346,0.556098,7.570073
+clase=PB-plus & hist=alto & temp=baja,RES=cambio,3,0.00416,0.00752,0.07346,0.553191,7.530513
+clase=PB-top & hist=alto,RES=cambio,2,0.0055,0.00998,0.07346,0.551102,7.502072
+hist=alto & millas=altas & nivel=Oro & temp=baja,RES=cambio,4,0.00204,0.00376,0.07346,0.542553,7.385696
+clase=PB-plus & hist=alto & millas=altas & temp=baja,RES=cambio,4,0.0026,0.00482,0.07346,0.539419,7.343031
+clase=PB-top & lead=31-90d,RES=cambio,2,0.00294,0.00546,0.07346,0.538462,7.329996
+clase=PB-plus & franja=tarde & hist=alto & millas=altas,RES=cambio,4,0.0021,0.0039,0.07346,0.538462,7.329996
+clase=PB-plus & franja=tarde & hist=alto & lead=8-30d,RES=cambio,4,0.00224,0.00416,0.07346,0.538462,7.329996
+clase=PB-top & dia=lun_vie & temp=baja,RES=cambio,3,0.00246,0.00458,0.07346,0.537118,7.311706
+clase=PB-plus & lead=31-90d,RES=cambio,2,0.00608,0.01134,0.07346,0.536155,7.298601
+clase=PB-plus & hist=alto & lead=8-30d & temp=baja,RES=cambio,4,0.00262,0.0049,0.07346,0.534694,7.278708
+hist=alto & nivel=Oro & temp=baja,RES=cambio,3,0.0021,0.00394,0.07346,0.532995,7.25558
+clase=PB-top & hist=alto & lead=8-30d,RES=cambio,3,0.0037,0.007,0.07346,0.528571,7.195364
+clase=PB-plus & hist=alto,RES=cambio,2,0.01056,0.02012,0.07346,0.524851,7.144717
+clase=PB-plus & franja=manana & lead=31-90d,RES=cambio,3,0.00208,0.00398,0.07346,0.522613,7.114254
+clase=PB-top & hist=alto & lead=8-30d & millas=altas,RES=cambio,4,0.0028,0.00536,0.07346,0.522388,7.111191
+clase=PB-plus & dia=mar_mie_jue & hist=alto & temp=alta,RES=cambio,4,0.00296,0.00572,0.07346,0.517483,7.044412
+clase=PB-plus & dia=mar_mie_jue & hist=alto & lead=8-30d & temp=alta,RES=cambio,5,0.00214,0.00414,0.07346,0.516908,7.036594
+clase=PB-plus & dia=mar_mie_jue & hist=alto & millas=altas,RES=cambio,4,0.0028,0.00546,0.07346,0.512821,6.980949
+clase=PB-plus & hist=alto & nivel=Plata,RES=cambio,3,0.00262,0.00512,0.07346,0.511719,6.965951
+clase=PB-plus & dia=mar_mie_jue & hist=alto,RES=cambio,3,0.00444,0.00868,0.07346,0.511521,6.963255
+clase=PB-plus & hist=alto & lead=8-30d,RES=cambio,3,0.0068,0.01336,0.07346,0.508982,6.928696
+clase=PB-top & hist=alto & temp=alta,RES=cambio,3,0.00316,0.00622,0.07346,0.508039,6.915853
+clase=PB-plus & hist=alto & temp=alta,RES=cambio,3,0.0064,0.0126,0.07346,0.507937,6.914464
+clase=PB-plus & dia=mar_mie_jue & hist=alto & lead=8-30d,RES=cambio,4,0.00312,0.00616,0.07346,0.506494,6.89482
+clase=PB-top & hist=alto & millas=altas & temp=alta,RES=cambio,4,0.00238,0.00474,0.07346,0.50211,6.835144
+clase=PB-plus & hist=alto & millas=altas,RES=cambio,3,0.00616,0.01238,0.07346,0.497577,6.773438
+clase=PB-plus & lead=31-90d & millas=altas & temp=alta,RES=cambio,4,0.00222,0.00448,0.07346,0.495536,6.745654
+hist=alto & nivel=Oro,RES=cambio,2,0.00528,0.01068,0.07346,0.494382,6.729949
+clase=PB-plus & hist=alto & lead=8-30d & temp=alta,RES=cambio,4,0.00418,0.00846,0.07346,0.49409,6.725971
+dia=mar_mie_jue & hist=alto & nivel=Oro,RES=cambio,3,0.00242,0.0049,0.07346,0.493878,6.723081
+clase=PB-plus & lead=31-90d & temp=alta,RES=cambio,3,0.00352,0.00716,0.07346,0.49162,6.692351
+clase=PB-top & hist=alto & lead=8-30d & temp=alta,RES=cambio,4,0.00212,0.00432,0.07346,0.490741,6.68038
+hist=alto & millas=altas & nivel=Oro,RES=cambio,3,0.00484,0.00992,0.07346,0.487903,6.641754
+dia=mar_mie_jue & hist=alto & millas=altas & nivel=Oro,RES=cambio,4,0.0022,0.00452,0.07346,0.486726,6.625724
+clase=PB-plus & dia=mar_mie_jue & lead=31-90d,RES=cambio,3,0.0023,0.00476,0.07346,0.483193,6.577638
+dia=lun_vie & nivel=Platino,RES=cambio,2,0.00336,0.007,0.07346,0.48,6.534168
+dia=lun_vie & millas=altas & nivel=Platino,RES=cambio,3,0.00334,0.00698,0.07346,0.47851,6.513885
+clase=PB-top & dia=mar_mie_jue & hist=alto,RES=cambio,3,0.002,0.0042,0.07346,0.47619,6.48231
+clase=PB-plus & franja=manana & hist=alto,RES=cambio,3,0.00366,0.0077,0.07346,0.475325,6.470524
+clase=PB-plus & hist=alto & nivel=Oro,RES=cambio,3,0.00398,0.00838,0.07346,0.47494,6.465292
+clase=PB-plus & hist=alto & lead=8-30d & millas=altas,RES=cambio,4,0.00384,0.0081,0.07346,0.474074,6.4535
+hist=alto & nivel=Oro & temp=alta,RES=cambio,3,0.00318,0.00674,0.07346,0.47181,6.42268
+clase=PB-plus & hist=alto & millas=altas & temp=alta,RES=cambio,4,0.00356,0.00756,0.07346,0.470899,6.410284
+clase=PB-plus & dia=finde & hist=alto,RES=cambio,3,0.00266,0.00566,0.07346,0.469965,6.397559
+clase=PB-plus & hist=alto & millas=altas & nivel=Oro,RES=cambio,4,0.00366,0.00784,0.07346,0.466837,6.354979
+clase=PB-top & dia=lun_vie & nivel=Platino,RES=cambio,3,0.00264,0.00566,0.07346,0.466431,6.349457
+clase=PB-top & dia=lun_vie & millas=altas & nivel=Platino,RES=cambio,4,0.00264,0.00566,0.07346,0.466431,6.349457
+clase=PB-top & dia=lun_vie & franja=tarde,RES=cambio,3,0.00242,0.00524,0.07346,0.461832,6.286851
+clase=PB-plus & franja=manana & hist=alto & millas=altas,RES=cambio,4,0.00228,0.00496,0.07346,0.459677,6.25752
+dia=lun_vie & lead=8-30d & nivel=Platino,RES=cambio,3,0.00212,0.00462,0.07346,0.458874,6.246589
+clase=PB-plus & hist=alto & nivel=Oro & temp=alta,RES=cambio,4,0.00238,0.0052,0.07346,0.457692,6.230497
+dia=lun_vie & lead=8-30d & millas=altas & nivel=Platino,RES=cambio,4,0.0021,0.0046,0.07346,0.456522,6.214562
+hist=alto & millas=altas & nivel=Oro & temp=alta,RES=cambio,4,0.0028,0.00616,0.07346,0.454545,6.187659
+clase=PB-top & dia=lun_vie & millas=altas,RES=cambio,3,0.00398,0.0088,0.07346,0.452273,6.156721
+hist=alto & lead=8-30d & nivel=Oro,RES=cambio,3,0.00326,0.00722,0.07346,0.451524,6.146523
+clase=PB-top & dia=lun_vie,RES=cambio,2,0.00518,0.01156,0.07346,0.448097,6.099876
+clase=PB-plus & franja=manana & hist=alto & lead=8-30d,RES=cambio,4,0.00222,0.00498,0.07346,0.445783,6.068379
+clase=PB-plus & hist=alto & lead=8-30d & millas=altas & temp=alta,RES=cambio,5,0.00222,0.00498,0.07346,0.445783,6.068379
+clase=PB-plus & franja=manana & hist=alto & temp=alta,RES=cambio,4,0.00208,0.0047,0.07346,0.442553,6.02441
+nivel=Platino & temp=baja,RES=cambio,2,0.00354,0.00804,0.07346,0.440299,5.993718
+clase=PB-plus & hist=alto & millas=altas & nivel=Oro & temp=alta,RES=cambio,5,0.0021,0.00478,0.07346,0.439331,5.980541
+millas=altas & nivel=Platino & temp=baja,RES=cambio,3,0.00352,0.00802,0.07346,0.438903,5.974717
+hist=alto & lead=8-30d & millas=altas & nivel=Oro,RES=cambio,4,0.0029,0.00662,0.07346,0.438066,5.963333
+clase=PB-plus & hist=alto & lead=8-30d & nivel=Oro,RES=cambio,4,0.00246,0.00562,0.07346,0.437722,5.95865
+clase=PB-plus & dia=lun_vie & hist=medio,RES=cambio,3,0.00276,0.0064,0.07346,0.43125,5.870542
+clase=PB-top & dia=lun_vie & lead=8-30d & millas=altas,RES=cambio,4,0.00252,0.00592,0.07346,0.425676,5.794659
+clase=PB-top & nivel=Platino & temp=baja,RES=cambio,3,0.00282,0.00664,0.07346,0.424699,5.781361
+clase=PB-top & millas=altas & nivel=Platino & temp=baja,RES=cambio,4,0.00282,0.00664,0.07346,0.424699,5.781361
+clase=PB-plus & hist=alto & lead=8-30d & millas=altas & nivel=Oro,RES=cambio,5,0.0022,0.0052,0.07346,0.423077,5.759283
+clase=PB-top & dia=lun_vie & lead=8-30d,RES=cambio,3,0.00334,0.0079,0.07346,0.422785,5.755306
+clase=PB-top & franja=manana & temp=baja,RES=cambio,3,0.00206,0.00488,0.07346,0.422131,5.746408
+clase=PB-plus & dia=lun_vie & nivel=Azul,RES=cambio,3,0.002,0.00476,0.07346,0.420168,5.719685
+franja=tarde & nivel=Platino,RES=cambio,2,0.0028,0.00668,0.07346,0.419162,5.705985
+franja=tarde & millas=altas & nivel=Platino,RES=cambio,3,0.0028,0.00668,0.07346,0.419162,5.705985
+clase=PB-top & temp=baja,RES=cambio,2,0.00558,0.01338,0.07346,0.41704,5.677108
+clase=PB-top & millas=altas & temp=baja,RES=cambio,3,0.00418,0.01008,0.07346,0.414683,5.645011
+clase=PB-plus & franja=tarde & hist=medio,RES=cambio,3,0.00264,0.00638,0.07346,0.413793,5.632904
+clase=PB-plus & dia=lun_vie & temp=baja,RES=cambio,3,0.00372,0.009,0.07346,0.413333,5.626645
+hist=medio & nivel=Platino,RES=cambio,2,0.00244,0.00592,0.07346,0.412162,5.610702
+hist=medio & millas=altas & nivel=Platino,RES=cambio,3,0.00242,0.0059,0.07346,0.410169,5.583576
+clase=PB-plus & dia=lun_vie & franja=manana,RES=cambio,3,0.00216,0.00528,0.07346,0.409091,5.568893
+clase=PB-plus & dia=lun_vie & millas=altas & temp=baja,RES=cambio,4,0.00214,0.00524,0.07346,0.408397,5.559447
+clase=PB-top & franja=tarde & nivel=Platino,RES=cambio,3,0.00232,0.0057,0.07346,0.407018,5.540669
+clase=PB-top & franja=tarde & millas=altas & nivel=Platino,RES=cambio,4,0.00232,0.0057,0.07346,0.407018,5.540669
+clase=PB-top & franja=tarde & millas=altas,RES=cambio,3,0.00352,0.00866,0.07346,0.406467,5.533168
+clase=PB-plus & dia=mar_mie_jue & hist=medio & millas=altas,RES=cambio,4,0.00202,0.00504,0.07346,0.400794,5.455944
+clase=PB-plus & dia=lun_vie,RES=cambio,2,0.00914,0.02284,0.07346,0.400175,5.447524
+clase=PB-top & dia=lun_vie & millas=altas & temp=alta,RES=cambio,4,0.00216,0.0054,0.07346,0.4,5.44514
+clase=PB-top & franja=tarde,RES=cambio,2,0.00458,0.0115,0.07346,0.398261,5.421466
+nivel=Platino,RES=cambio,1,0.0083,0.02088,0.07346,0.39751,5.411238
+millas=altas & nivel=Platino,RES=cambio,2,0.00826,0.02084,0.07346,0.396353,5.395496
+clase=PB-plus & dia=lun_vie & nivel=Plata,RES=cambio,3,0.0022,0.00556,0.07346,0.395683,5.38638
+clase=PB-plus & dia=mar_mie_jue & franja=tarde & millas=altas,RES=cambio,4,0.0021,0.00532,0.07346,0.394737,5.373494
+clase=PB-plus & franja=tarde & temp=baja,RES=cambio,3,0.00288,0.0073,0.07346,0.394521,5.370549
+clase=PB-plus & dia=lun_vie & franja=tarde,RES=cambio,3,0.00408,0.01036,0.07346,0.393822,5.361045
+clase=PB-plus & hist=medio & lead=8-30d & millas=altas & temp=alta,RES=cambio,5,0.002,0.00508,0.07346,0.393701,5.35939
+clase=PB-plus & dia=lun_vie & millas=altas,RES=cambio,3,0.00532,0.01354,0.07346,0.39291,5.348624
+franja=manana & nivel=Platino,RES=cambio,2,0.00286,0.0073,0.07346,0.391781,5.333254
+clase=PB-plus & dia=lun_vie & temp=alta,RES=cambio,3,0.00542,0.01384,0.07346,0.391618,5.331044
+clase=PB-plus & hist=medio & millas=altas & temp=alta,RES=cambio,4,0.00302,0.00772,0.07346,0.391192,5.325234
+clase=PB-plus & franja=tarde & nivel=Plata,RES=cambio,3,0.00224,0.00574,0.07346,0.390244,5.312332
+clase=PB-top & dia=lun_vie & temp=alta,RES=cambio,3,0.00272,0.00698,0.07346,0.389685,5.304721
+clase=PB-top & franja=noche & millas=altas,RES=cambio,3,0.002,0.00514,0.07346,0.389105,5.296829
+franja=manana & millas=altas & nivel=Platino,RES=cambio,3,0.00282,0.00726,0.07346,0.38843,5.287636
+lead=8-30d & nivel=Platino & temp=baja,RES=cambio,3,0.00216,0.00558,0.07346,0.387097,5.269491
+clase=PB-plus & hist=medio & millas=altas,RES=cambio,3,0.00472,0.01224,0.07346,0.385621,5.2494
+clase=PB-top & nivel=Platino,RES=cambio,2,0.00664,0.01722,0.07346,0.385598,5.24909
+clase=PB-top & millas=altas & nivel=Platino,RES=cambio,3,0.00664,0.01722,0.07346,0.385598,5.24909
+clase=PB-top & lead=8-30d & temp=baja,RES=cambio,3,0.0036,0.00934,0.07346,0.385439,5.246923
+lead=8-30d & millas=altas & nivel=Platino & temp=baja,RES=cambio,4,0.00214,0.00556,0.07346,0.384892,5.239478
+clase=PB-plus & hist=medio & millas=altas & nivel=Oro & temp=alta,RES=cambio,5,0.002,0.0052,0.07346,0.384615,5.235712
+clase=PB-plus & dia=lun_vie & franja=tarde & temp=alta,RES=cambio,4,0.0027,0.00704,0.07346,0.383523,5.220838
+clase=PB-plus & dia=lun_vie & millas=altas & temp=alta,RES=cambio,4,0.00318,0.0083,0.07346,0.383133,5.215526
+dia=lun_vie & nivel=Oro,RES=cambio,2,0.00438,0.01144,0.07346,0.382867,5.211913
+clase=PB-plus & dia=lun_vie & lead=8-30d & temp=baja,RES=cambio,4,0.00222,0.0058,0.07346,0.382759,5.210436
+clase=PB-top & franja=tarde & millas=altas & temp=alta,RES=cambio,4,0.0023,0.00602,0.07346,0.38206,5.200923
+clase=PB-top & franja=noche,RES=cambio,2,0.00254,0.00666,0.07346,0.381381,5.191688
+dia=lun_vie & millas=altas & nivel=Oro,RES=cambio,3,0.0041,0.01076,0.07346,0.381041,5.187053
+clase=PB-plus & nivel=Plata & temp=baja,RES=cambio,3,0.00254,0.00668,0.07346,0.38024,5.176144
+clase=PB-plus & hist=medio & nivel=Oro & temp=alta,RES=cambio,4,0.00208,0.00548,0.07346,0.379562,5.166921
+clase=PB-plus & dia=mar_mie_jue & millas=altas & temp=baja,RES=cambio,4,0.00232,0.00612,0.07346,0.379085,5.160427
+clase=PB-plus & dia=lun_vie & franja=tarde & millas=altas,RES=cambio,4,0.00238,0.00628,0.07346,0.378981,5.15901
+clase=PB-plus & hist=medio & lead=8-30d & temp=alta,RES=cambio,4,0.00318,0.0084,0.07346,0.378571,5.153436
+clase=PB-top & franja=manana & nivel=Platino,RES=cambio,3,0.00222,0.0059,0.07346,0.376271,5.122123
+clase=PB-top & franja=manana & millas=altas & nivel=Platino,RES=cambio,4,0.00222,0.0059,0.07346,0.376271,5.122123
+clase=PB-plus & dia=lun_vie & lead=8-30d,RES=cambio,3,0.0056,0.0149,0.07346,0.375839,5.116239
+clase=PB-plus & hist=medio & lead=8-30d & millas=altas,RES=cambio,4,0.00298,0.00796,0.07346,0.374372,5.096268
+clase=PB-plus & dia=lun_vie & nivel=Oro,RES=cambio,3,0.00338,0.00904,0.07346,0.373894,5.08976
+clase=PB-plus & millas=altas & temp=baja,RES=cambio,3,0.00604,0.0162,0.07346,0.37284,5.075408
+clase=PB-plus & dia=lun_vie & nivel=Oro & temp=alta,RES=cambio,4,0.00214,0.00574,0.07346,0.372822,5.075174
+clase=PB-plus & dia=lun_vie & millas=altas & nivel=Oro,RES=cambio,4,0.00316,0.00848,0.07346,0.372642,5.072713
+clase=PB-top & millas=altas,RES=cambio,2,0.01006,0.027,0.07346,0.372593,5.072047
+clase=PB-plus & dia=lun_vie & franja=tarde & lead=8-30d,RES=cambio,4,0.00244,0.00656,0.07346,0.371951,5.063316
+clase=PB-top,RES=cambio,1,0.01336,0.03592,0.07346,0.371938,5.063131
+lead=8-30d & nivel=Platino,RES=cambio,2,0.00526,0.01416,0.07346,0.371469,5.056751
+clase=PB-plus & dia=lun_vie & lead=8-30d & temp=alta,RES=cambio,4,0.00338,0.0091,0.07346,0.371429,5.056202
+clase=PB-plus & hist=medio & millas=altas & nivel=Oro,RES=cambio,4,0.00296,0.00798,0.07346,0.370927,5.049378
+nivel=Platino & temp=alta,RES=cambio,2,0.00476,0.01284,0.07346,0.370717,5.046508
+lead=8-30d & millas=altas & nivel=Platino,RES=cambio,3,0.00524,0.01414,0.07346,0.37058,5.044649
+clase=PB-plus & dia=lun_vie & lead=8-30d & millas=altas,RES=cambio,4,0.00326,0.0088,0.07346,0.370455,5.042942
+clase=PB-plus & nivel=Azul & temp=baja,RES=cambio,3,0.002,0.0054,0.07346,0.37037,5.041796
+millas=altas & nivel=Platino & temp=alta,RES=cambio,3,0.00474,0.01282,0.07346,0.369735,5.033144
+clase=PB-plus & lead=8-30d & millas=altas & nivel=Plata,RES=cambio,4,0.00258,0.00698,0.07346,0.369628,5.031684
+clase=PB-plus & hist=medio & temp=alta,RES=cambio,3,0.00466,0.01264,0.07346,0.368671,5.018662
+clase=PB-top & franja=tarde & temp=alta,RES=cambio,3,0.00288,0.00782,0.07346,0.368286,5.013428
+clase=PB-top & lead=8-30d & millas=altas & temp=baja,RES=cambio,4,0.00262,0.00712,0.07346,0.367978,5.009223
+hist=medio & millas=altas & nivel=Oro & temp=alta,RES=cambio,4,0.00238,0.00648,0.07346,0.367284,4.999782
+clase=PB-plus & temp=baja,RES=cambio,2,0.00978,0.02668,0.07346,0.366567,4.990018
+clase=PB-plus & hist=medio,RES=cambio,2,0.00748,0.02044,0.07346,0.365949,4.981611
+clase=PB-top & franja=tarde & lead=8-30d,RES=cambio,3,0.00298,0.00816,0.07346,0.365196,4.97136
+clase=PB-plus & franja=tarde & millas=altas,RES=cambio,3,0.00514,0.01408,0.07346,0.365057,4.969464
+clase=PB-plus & dia=mar_mie_jue & hist=medio,RES=cambio,3,0.00302,0.00828,0.07346,0.364734,4.965074
+hist=medio & nivel=Oro & temp=alta,RES=cambio,3,0.00248,0.0068,0.07346,0.364706,4.964687
+clase=PB-plus & lead=8-30d & nivel=Plata & temp=alta,RES=cambio,4,0.00268,0.00736,0.07346,0.36413,4.956853
+clase=PB-plus & franja=tarde,RES=cambio,2,0.00836,0.02296,0.07346,0.364111,4.956595
+clase=PB-plus & lead=8-30d & nivel=Plata,RES=cambio,3,0.00422,0.0116,0.07346,0.363793,4.952261
+dia=lun_vie & nivel=Oro & temp=alta,RES=cambio,3,0.00266,0.00732,0.07346,0.363388,4.946746
+clase=PB-top & hist=medio & lead=8-30d,RES=cambio,3,0.00242,0.00666,0.07346,0.363363,4.946411
+clase=PB-plus & hist=medio & nivel=Oro,RES=cambio,3,0.00308,0.00848,0.07346,0.363208,4.94429
+clase=PB-top & franja=tarde & lead=8-30d & millas=altas,RES=cambio,4,0.00222,0.00612,0.07346,0.362745,4.937995
+clase=PB-plus & dia=mar_mie_jue & franja=noche,RES=cambio,3,0.00222,0.00612,0.07346,0.362745,4.937995
+clase=PB-plus & franja=manana & millas=altas & temp=baja,RES=cambio,4,0.00214,0.0059,0.07346,0.362712,4.937542
+hist=medio & millas=altas & nivel=Oro,RES=cambio,3,0.00356,0.00984,0.07346,0.361789,4.924974
+clase=PB-plus & hist=medio & temp=baja,RES=cambio,3,0.00282,0.0078,0.07346,0.361538,4.921569
+lead=8-30d & nivel=Platino & temp=alta,RES=cambio,3,0.0031,0.00858,0.07346,0.361305,4.918396
+lead=8-30d & millas=altas & nivel=Platino & temp=alta,RES=cambio,4,0.0031,0.00858,0.07346,0.361305,4.918396
+clase=PB-top & nivel=Platino & temp=alta,RES=cambio,3,0.00382,0.01058,0.07346,0.361059,4.915037
+clase=PB-top & millas=altas & nivel=Platino & temp=alta,RES=cambio,4,0.00382,0.01058,0.07346,0.361059,4.915037
+dia=lun_vie & lead=8-30d & nivel=Oro,RES=cambio,3,0.00278,0.00772,0.07346,0.360104,4.902037
+franja=noche & millas=altas & nivel=Oro,RES=cambio,3,0.00228,0.00634,0.07346,0.359621,4.895473
+clase=PB-plus & millas=medias,RES=cambio,2,0.0045,0.01252,0.07346,0.359425,4.892798
+clase=PB-plus & dia=mar_mie_jue & millas=altas,RES=cambio,3,0.00644,0.01794,0.07346,0.358974,4.886664
+millas=altas & nivel=Oro & temp=baja,RES=cambio,3,0.00458,0.01276,0.07346,0.358934,4.886117
+clase=PB-plus & dia=mar_mie_jue & franja=tarde,RES=cambio,3,0.00296,0.00826,0.07346,0.358354,4.878213
+clase=PB-plus & nivel=Azul,RES=cambio,2,0.00514,0.01436,0.07346,0.357939,4.872566
+clase=PB-plus & millas=altas & nivel=Plata,RES=cambio,3,0.00388,0.01084,0.07346,0.357934,4.872496
+nivel=Oro & temp=baja,RES=cambio,2,0.00484,0.01354,0.07346,0.357459,4.866041
+clase=PB-top & dia=mar_mie_jue,RES=cambio,2,0.00524,0.01466,0.07346,0.357435,4.865712
+dia=mar_mie_jue & nivel=Oro,RES=cambio,2,0.00544,0.01522,0.07346,0.357424,4.865565
+clase=PB-plus & franja=madrugada,RES=cambio,2,0.00378,0.01058,0.07346,0.357278,4.86357
+clase=PB-top & lead=8-30d & nivel=Platino,RES=cambio,3,0.00424,0.01188,0.07346,0.356902,4.858458
+clase=PB-top & lead=8-30d & millas=altas & nivel=Platino,RES=cambio,4,0.00424,0.01188,0.07346,0.356902,4.858458
+dia=mar_mie_jue & nivel=Platino,RES=cambio,2,0.003,0.00842,0.07346,0.356295,4.850184
+dia=mar_mie_jue & millas=altas & nivel=Platino,RES=cambio,3,0.003,0.00842,0.07346,0.356295,4.850184
+clase=PB-top & hist=medio,RES=cambio,2,0.00354,0.00994,0.07346,0.356137,4.848037
+clase=PB-plus & dia=mar_mie_jue & temp=baja,RES=cambio,3,0.00346,0.00972,0.07346,0.355967,4.845727
+hist=medio & nivel=Oro,RES=cambio,2,0.0037,0.0104,0.07346,0.355769,4.843033
+dia=lun_vie & millas=altas & nivel=Oro & temp=alta,RES=cambio,4,0.00244,0.00686,0.07346,0.355685,4.841889
+dia=lun_vie & lead=8-30d & millas=altas & nivel=Oro,RES=cambio,4,0.00258,0.00726,0.07346,0.355372,4.837625
+clase=PB-plus & franja=tarde & millas=altas & temp=alta,RES=cambio,4,0.00342,0.00964,0.07346,0.354772,4.829455
+clase=PB-top & millas=altas & nivel=Oro,RES=cambio,3,0.00254,0.00716,0.07346,0.354749,4.82914
+clase=PB-plus & lead=8-30d & millas=medias,RES=cambio,3,0.00288,0.00812,0.07346,0.35468,4.828203
+clase=PB-plus & dia=mar_mie_jue & lead=8-30d & millas=altas & temp=alta,RES=cambio,5,0.00278,0.00784,0.07346,0.354592,4.827006
+clase=PB-plus & nivel=Plata,RES=cambio,2,0.00624,0.0176,0.07346,0.354545,4.826374
+clase=PB-plus & millas=bajas & nivel=Azul,RES=cambio,3,0.0025,0.00706,0.07346,0.354108,4.820414
+clase=PB-plus & hist=medio & lead=8-30d,RES=cambio,3,0.0047,0.01328,0.07346,0.353916,4.817801
+clase=PB-top & lead=8-30d,RES=cambio,2,0.00874,0.0247,0.07346,0.353846,4.816855
+clase=PB-plus & millas=bajas,RES=cambio,2,0.003,0.00848,0.07346,0.353774,4.815867
+clase=PB-plus & franja=noche & temp=alta,RES=cambio,3,0.00306,0.00866,0.07346,0.353349,4.810083
+clase=PB-plus & dia=mar_mie_jue & nivel=Plata,RES=cambio,3,0.0026,0.00736,0.07346,0.353261,4.808887
+clase=PB-plus & dia=mar_mie_jue & lead=8-30d & millas=altas,RES=cambio,4,0.00418,0.01184,0.07346,0.353041,4.805888
+franja=noche & nivel=Oro,RES=cambio,2,0.00242,0.00686,0.07346,0.35277,4.802201
+clase=PB-plus & dia=lun_vie & lead=8-30d & nivel=Oro,RES=cambio,4,0.00218,0.00618,0.07346,0.352751,4.801944
+clase=PB-plus & dia=mar_mie_jue & nivel=Oro,RES=cambio,3,0.00424,0.01202,0.07346,0.352745,4.801871
+clase=PB-top & nivel=Oro,RES=cambio,2,0.0027,0.00766,0.07346,0.35248,4.798263
+clase=PB-plus & franja=noche,RES=cambio,2,0.00468,0.01328,0.07346,0.35241,4.7973
+clase=PB-top & dia=mar_mie_jue & nivel=Platino,RES=cambio,3,0.00248,0.00704,0.07346,0.352273,4.795436
+clase=PB-top & dia=mar_mie_jue & millas=altas & nivel=Platino,RES=cambio,4,0.00248,0.00704,0.07346,0.352273,4.795436
+clase=PB-plus & millas=altas,RES=cambio,2,0.01526,0.04334,0.07346,0.3521,4.79308
+franja=tarde & nivel=Oro,RES=cambio,2,0.00414,0.01176,0.07346,0.352041,4.792279
+clase=PB-plus & franja=noche & millas=altas,RES=cambio,3,0.00276,0.00784,0.07346,0.352041,4.792279
+clase=PB-top & dia=mar_mie_jue & lead=8-30d & temp=alta,RES=cambio,4,0.00232,0.0066,0.07346,0.351515,4.785123
+franja=tarde & millas=altas & nivel=Oro,RES=cambio,3,0.0039,0.0111,0.07346,0.351351,4.782893
+clase=PB-top & hist=medio & temp=alta,RES=cambio,3,0.00228,0.0065,0.07346,0.350769,4.774969
+clase=PB-plus,RES=cambio,1,0.02508,0.07152,0.07346,0.350671,4.773634
+clase=PB-top & hist=medio & millas=altas,RES=cambio,3,0.00258,0.00736,0.07346,0.350543,4.771896
+clase=PB-plus & nivel=Azul & temp=alta,RES=cambio,3,0.00314,0.00896,0.07346,0.350446,4.770575
+clase=PB-plus & franja=madrugada & lead=8-30d,RES=cambio,3,0.00248,0.00708,0.07346,0.350282,4.768343
+dia=mar_mie_jue & millas=altas & nivel=Oro,RES=cambio,3,0.00502,0.01434,0.07346,0.35007,4.765447
+clase=PB-plus & franja=tarde & temp=alta,RES=cambio,3,0.00548,0.01566,0.07346,0.349936,4.763628
+clase=PB-plus & dia=lun_vie & lead=8-30d & millas=altas & nivel=Oro,RES=cambio,5,0.00204,0.00584,0.07346,0.349315,4.755174
+clase=PB-top & dia=mar_mie_jue & lead=8-30d,RES=cambio,3,0.00354,0.01014,0.07346,0.349112,4.752415
+clase=PB-plus & dia=mar_mie_jue & millas=altas & temp=alta,RES=cambio,4,0.00412,0.01182,0.07346,0.348562,4.744919
+clase=PB-top & franja=manana & lead=8-30d,RES=cambio,3,0.0029,0.00832,0.07346,0.348558,4.744864
+dia=mar_mie_jue & nivel=Oro & temp=alta,RES=cambio,3,0.00352,0.0101,0.07346,0.348515,4.744281
+clase=PB-plus & franja=tarde & lead=8-30d & millas=altas & temp=alta,RES=cambio,5,0.00218,0.00626,0.07346,0.348243,4.740577
+clase=PB-plus & franja=manana & temp=baja,RES=cambio,3,0.00338,0.00972,0.07346,0.347737,4.733687
+clase=PB-plus & franja=noche & lead=8-30d,RES=cambio,3,0.00308,0.00886,0.07346,0.34763,4.732232
+clase=PB-top & millas=altas & temp=alta,RES=cambio,3,0.00588,0.01692,0.07346,0.347518,4.730707
+clase=PB-plus & franja=tarde & lead=8-30d & millas=altas,RES=cambio,4,0.00318,0.00916,0.07346,0.347162,4.725859
+clase=PB-top & franja=manana,RES=cambio,2,0.00432,0.01246,0.07346,0.346709,4.719704
+clase=PB-top & dia=mar_mie_jue & millas=altas,RES=cambio,3,0.00382,0.01102,0.07346,0.346642,4.718792
+clase=PB-plus & nivel=Oro & temp=baja,RES=cambio,3,0.00372,0.01074,0.07346,0.346369,4.715066
+clase=PB-top & lead=8-30d & nivel=Platino & temp=alta,RES=cambio,4,0.0025,0.00722,0.07346,0.34626,4.713591
+clase=PB-top & lead=8-30d & millas=altas & nivel=Platino & temp=alta,RES=cambio,5,0.0025,0.00722,0.07346,0.34626,4.713591
+clase=PB-plus & lead=8-30d & millas=altas & temp=baja,RES=cambio,4,0.00368,0.01064,0.07346,0.345865,4.708204
+clase=PB-plus & millas=medias & temp=alta,RES=cambio,3,0.00268,0.00776,0.07346,0.345361,4.701345
+clase=PB-top & temp=alta,RES=cambio,2,0.00778,0.02254,0.07346,0.345164,4.698668
+clase=PB-plus & dia=mar_mie_jue & millas=altas & nivel=Oro,RES=cambio,4,0.00392,0.01136,0.07346,0.34507,4.697392
+clase=PB-plus & millas=altas & nivel=Oro & temp=baja,RES=cambio,4,0.00348,0.0101,0.07346,0.344554,4.690368
+dia=mar_mie_jue & millas=altas & nivel=Oro & temp=alta,RES=cambio,4,0.00326,0.00948,0.07346,0.343882,4.681212
+clase=PB-plus & franja=madrugada & millas=altas,RES=cambio,3,0.0022,0.0064,0.07346,0.34375,4.679417
+clase=PB-plus & franja=manana & millas=altas,RES=cambio,3,0.00516,0.01502,0.07346,0.343542,4.676585
+clase=PB-plus & dia=mar_mie_jue & nivel=Oro & temp=alta,RES=cambio,4,0.00272,0.00792,0.07346,0.343434,4.67512
+clase=PB-top & lead=8-30d & millas=altas,RES=cambio,3,0.0064,0.01868,0.07346,0.342612,4.663932
+clase=PB-plus & dia=mar_mie_jue,RES=cambio,2,0.01,0.02922,0.07346,0.342231,4.658744
+hist=medio & lead=8-30d & nivel=Oro,RES=cambio,3,0.00232,0.00678,0.07346,0.342183,4.658085
+clase=PB-top & dia=mar_mie_jue & temp=alta,RES=cambio,3,0.00336,0.00982,0.07346,0.342159,4.657757
+clase=PB-plus & franja=tarde & lead=8-30d,RES=cambio,3,0.00518,0.01514,0.07346,0.34214,4.657501
+clase=PB-plus & dia=mar_mie_jue & lead=8-30d & temp=alta,RES=cambio,4,0.00446,0.01304,0.07346,0.342025,4.655929
+hist=medio & lead=8-30d & millas=altas & nivel=Oro,RES=cambio,4,0.0022,0.00644,0.07346,0.341615,4.650353
+clase=PB-plus & dia=mar_mie_jue & millas=altas & nivel=Oro & temp=alta,RES=cambio,5,0.00256,0.0075,0.07346,0.341333,4.64652
+clase=PB-plus & temp=alta,RES=cambio,2,0.0153,0.04484,0.07346,0.341213,4.644884
+nivel=Oro,RES=cambio,1,0.01262,0.0371,0.07346,0.340162,4.630571
+clase=PB-plus & millas=altas & temp=alta,RES=cambio,3,0.00922,0.02714,0.07346,0.33972,4.624557
+clase=PB-plus & millas=altas & nivel=Plata & temp=alta,RES=cambio,4,0.00224,0.0066,0.07346,0.339394,4.620119
+clase=PB-top & franja=manana & millas=altas,RES=cambio,3,0.00314,0.00926,0.07346,0.339093,4.616021
+clase=PB-plus & nivel=Plata & temp=alta,RES=cambio,3,0.0037,0.01092,0.07346,0.338828,4.612413
+millas=altas & nivel=Oro,RES=cambio,2,0.01178,0.03478,0.07346,0.3387,4.610678
+clase=PB-plus & franja=tarde & lead=8-30d & temp=alta,RES=cambio,4,0.00346,0.01024,0.07346,0.337891,4.599655
+clase=PB-plus & lead=8-30d & millas=altas,RES=cambio,3,0.0096,0.02842,0.07346,0.33779,4.598289
+clase=PB-plus & franja=tarde & nivel=Oro,RES=cambio,3,0.00322,0.00954,0.07346,0.337526,4.594694
+franja=tarde & nivel=Oro & temp=alta,RES=cambio,3,0.00276,0.00818,0.07346,0.337408,4.593089
+clase=PB-plus & dia=mar_mie_jue & lead=8-30d,RES=cambio,3,0.00658,0.01952,0.07346,0.33709,4.588758
+clase=PB-plus & nivel=Oro,RES=cambio,2,0.00992,0.02944,0.07346,0.336957,4.586939
+dia=mar_mie_jue & lead=8-30d & nivel=Oro,RES=cambio,3,0.0035,0.0104,0.07346,0.336538,4.581248
+clase=PB-plus & dia=mar_mie_jue & franja=manana & millas=altas,RES=cambio,4,0.00222,0.0066,0.07346,0.336364,4.578868
+clase=PB-plus & franja=tarde & millas=altas & nivel=Oro,RES=cambio,4,0.00302,0.009,0.07346,0.335556,4.567868
+clase=PB-plus & dia=mar_mie_jue & temp=alta,RES=cambio,3,0.00654,0.0195,0.07346,0.335385,4.565541
+clase=PB-plus & lead=8-30d & temp=alta,RES=cambio,3,0.00998,0.02976,0.07346,0.335349,4.565062
+clase=PB-plus & lead=8-30d,RES=cambio,2,0.01588,0.04736,0.07346,0.335304,4.564444
+clase=PB-plus & lead=8-30d & temp=baja,RES=cambio,3,0.0059,0.0176,0.07346,0.335227,4.563399
+franja=tarde & millas=altas & nivel=Oro & temp=alta,RES=cambio,4,0.00258,0.0077,0.07346,0.335065,4.561189
+clase=PB-top & lead=8-30d & temp=alta,RES=cambio,3,0.00514,0.01536,0.07346,0.334635,4.555342
+clase=PB-plus & millas=altas & nivel=Oro,RES=cambio,3,0.00924,0.02762,0.07346,0.33454,4.554046
+clase=PB-plus & franja=manana,RES=cambio,2,0.00826,0.0247,0.07346,0.334413,4.552314
+clase=PB-top & dia=mar_mie_jue & millas=altas & temp=alta,RES=cambio,4,0.00244,0.00732,0.07346,0.333333,4.537617
+dia=mar_mie_jue & lead=8-30d & nivel=Oro & temp=alta,RES=cambio,4,0.0023,0.0069,0.07346,0.333333,4.537617
+clase=PB-plus & dia=mar_mie_jue & lead=8-30d & nivel=Oro,RES=cambio,4,0.00274,0.00822,0.07346,0.333333,4.537617
+clase=PB-plus & franja=manana & lead=8-30d & millas=altas & temp=alta,RES=cambio,5,0.00202,0.00606,0.07346,0.333333,4.537617
+clase=PB-plus & lead=8-30d & millas=altas & temp=alta,RES=cambio,4,0.00592,0.01778,0.07346,0.332958,4.532513
+clase=PB-plus & franja=manana & lead=8-30d & millas=altas,RES=cambio,4,0.0033,0.00994,0.07346,0.331992,4.519357
+clase=PB-plus & nivel=Oro & temp=alta,RES=cambio,3,0.0062,0.0187,0.07346,0.331551,4.513352
+lead=8-30d & nivel=Oro & temp=baja,RES=cambio,3,0.00304,0.00918,0.07346,0.331155,4.507959
+clase=PB-plus & franja=manana & millas=altas & temp=alta,RES=cambio,4,0.00302,0.00912,0.07346,0.33114,4.507764
+clase=PB-plus & lead=8-30d & nivel=Azul,RES=cambio,3,0.00298,0.00902,0.07346,0.330377,4.497372
+clase=PB-plus & franja=tarde & nivel=Oro & temp=alta,RES=cambio,4,0.0022,0.00666,0.07346,0.33033,4.496737
+lead=8-30d & millas=altas & nivel=Oro & temp=baja,RES=cambio,4,0.0029,0.00878,0.07346,0.330296,4.496272
+nivel=Oro & temp=alta,RES=cambio,2,0.00778,0.02356,0.07346,0.330221,4.495245
+clase=PB-plus & millas=altas & nivel=Oro & temp=alta,RES=cambio,4,0.00576,0.01752,0.07346,0.328767,4.475458
+clase=PB-plus & nivel=NoSocio,RES=cambio,2,0.00212,0.00646,0.07346,0.328173,4.467375
+clase=PB-plus & millas=sin_millas & nivel=NoSocio,RES=cambio,3,0.00212,0.00646,0.07346,0.328173,4.467375
+dia=mar_mie_jue & lead=8-30d & millas=altas & nivel=Oro,RES=cambio,4,0.0032,0.00976,0.07346,0.327869,4.46323
+clase=PB-plus & dia=mar_mie_jue & lead=8-30d & temp=baja,RES=cambio,4,0.00212,0.00648,0.07346,0.32716,4.453587
+clase=PB-top & lead=8-30d & millas=altas & temp=alta,RES=cambio,4,0.00378,0.01156,0.07346,0.32699,4.451261
+millas=altas & nivel=Oro & temp=alta,RES=cambio,3,0.0072,0.02202,0.07346,0.326975,4.451068
+clase=PB-top & franja=manana & lead=8-30d & millas=altas,RES=cambio,4,0.00204,0.00624,0.07346,0.326923,4.450355
+clase=PB-plus & dia=finde & temp=baja,RES=cambio,3,0.0026,0.00796,0.07346,0.326633,4.446408
+clase=PB-plus & dia=mar_mie_jue & lead=8-30d & millas=altas & nivel=Oro,RES=cambio,5,0.00252,0.00772,0.07346,0.326425,4.443573
+clase=PB-plus & franja=tarde & millas=altas & nivel=Oro & temp=alta,RES=cambio,5,0.00204,0.00626,0.07346,0.325879,4.436137
+clase=PB-plus & franja=manana & temp=alta,RES=cambio,3,0.00488,0.01498,0.07346,0.325768,4.434627
+dia=mar_mie_jue & lead=8-30d & millas=altas & nivel=Oro & temp=alta,RES=cambio,5,0.00208,0.0064,0.07346,0.325,4.424176
+clase=PB-plus & millas=sin_millas,RES=cambio,2,0.00232,0.00718,0.07346,0.32312,4.398581
+clase=PB-plus & franja=manana & hist=medio,RES=cambio,3,0.00234,0.00728,0.07346,0.321429,4.375559
+clase=PB-plus & franja=manana & lead=8-30d & temp=alta,RES=cambio,4,0.0032,0.00996,0.07346,0.321285,4.373607
+clase=PB-plus & dia=mar_mie_jue & franja=manana,RES=cambio,3,0.0035,0.01092,0.07346,0.320513,4.363093
+clase=PB-top & dia=mar_mie_jue & lead=8-30d & millas=altas,RES=cambio,4,0.00248,0.00774,0.07346,0.320413,4.36174
+clase=PB-plus & franja=manana & nivel=Oro,RES=cambio,3,0.00338,0.01056,0.07346,0.320076,4.357143
+clase=PB-plus & lead=8-30d & nivel=Oro & temp=baja,RES=cambio,4,0.00232,0.00726,0.07346,0.319559,4.350112
+franja=manana & nivel=Oro,RES=cambio,2,0.0042,0.01316,0.07346,0.319149,4.344527
+clase=PB-plus & dia=mar_mie_jue & franja=manana & temp=alta,RES=cambio,4,0.00254,0.00796,0.07346,0.319095,4.343799
+clase=PB-plus & dia=mar_mie_jue & franja=manana & lead=8-30d,RES=cambio,4,0.00224,0.00702,0.07346,0.319088,4.343702
+lead=8-30d & nivel=Oro,RES=cambio,2,0.00796,0.02502,0.07346,0.318145,4.330867
+clase=PB-plus & lead=8-30d & millas=altas & nivel=Oro & temp=baja,RES=cambio,5,0.0022,0.00692,0.07346,0.317919,4.327785
+clase=PB-plus & franja=manana & millas=altas & nivel=Oro,RES=cambio,4,0.00316,0.00998,0.07346,0.316633,4.310281
+franja=tarde & lead=8-30d & millas=altas & nivel=Oro,RES=cambio,4,0.00236,0.00746,0.07346,0.316354,4.306478
+clase=PB-plus & lead=8-30d & nivel=Oro,RES=cambio,3,0.00626,0.0198,0.07346,0.316162,4.303861
+clase=PB-plus & franja=manana & lead=8-30d,RES=cambio,3,0.00514,0.01628,0.07346,0.315725,4.297915
+clase=PB-top & dia=finde & millas=altas,RES=cambio,3,0.00226,0.00718,0.07346,0.314763,4.284825
+clase=PB-plus & lead=8-30d & nivel=Oro & temp=alta,RES=cambio,4,0.00394,0.01254,0.07346,0.314195,4.277084
+lead=8-30d & millas=altas & nivel=Oro,RES=cambio,3,0.00736,0.02344,0.07346,0.313993,4.274342
+franja=manana & millas=altas & nivel=Oro,RES=cambio,3,0.0039,0.01244,0.07346,0.313505,4.267694
+franja=tarde & lead=8-30d & nivel=Oro,RES=cambio,3,0.00248,0.00792,0.07346,0.313131,4.26261
+clase=PB-plus & lead=8-30d & millas=altas & nivel=Oro,RES=cambio,4,0.0058,0.01854,0.07346,0.312837,4.258605
+lead=8-30d & nivel=Oro & temp=alta,RES=cambio,3,0.00492,0.01584,0.07346,0.310606,4.228234
+clase=PB-plus & franja=tarde & lead=8-30d & nivel=Oro,RES=cambio,4,0.002,0.00644,0.07346,0.310559,4.227593
+clase=PB-plus & lead=8-30d & millas=altas & nivel=Oro & temp=alta,RES=cambio,5,0.0036,0.01162,0.07346,0.309811,4.217406
+franja=manana & lead=8-30d & nivel=Oro,RES=cambio,3,0.00276,0.00896,0.07346,0.308036,4.193244
+franja=manana & nivel=Oro & temp=alta,RES=cambio,3,0.0024,0.00782,0.07346,0.306905,4.177857
+clase=PB-plus & dia=finde & franja=manana,RES=cambio,3,0.0026,0.0085,0.07346,0.305882,4.163931
+clase=PB-plus & dia=finde,RES=cambio,2,0.00594,0.01946,0.07346,0.305242,4.155207
+lead=8-30d & millas=altas & nivel=Oro & temp=alta,RES=cambio,4,0.00446,0.01466,0.07346,0.304229,4.141427
+clase=PB-top & dia=finde,RES=cambio,2,0.00294,0.0097,0.07346,0.303093,4.125957
+franja=manana & millas=altas & nivel=Oro & temp=alta,RES=cambio,4,0.00222,0.00736,0.07346,0.30163,4.10605
+clase=PB-plus & franja=manana & lead=8-30d & nivel=Oro,RES=cambio,4,0.00216,0.00718,0.07346,0.300836,4.095231
+franja=manana & lead=8-30d & millas=altas & nivel=Oro,RES=cambio,4,0.00252,0.0084,0.07346,0.3,4.083855
+clase=PB-top & franja=manana & temp=alta,RES=cambio,3,0.00226,0.00758,0.07346,0.298153,4.058713
+clase=PB-plus & dia=finde & millas=altas,RES=cambio,3,0.0035,0.01186,0.07346,0.29511,4.017283
+clase=PB-plus & dia=finde & temp=alta,RES=cambio,3,0.00334,0.0115,0.07346,0.290435,3.953645
+clase=PB-plus & dia=finde & lead=8-30d,RES=cambio,3,0.0037,0.01294,0.07346,0.285935,3.892392
+clase=PB-plus & dia=finde & lead=8-30d & temp=alta,RES=cambio,4,0.00214,0.00762,0.07346,0.28084,3.823032
+clase=PB-plus & dia=finde & millas=altas & nivel=Oro,RES=cambio,4,0.00216,0.00778,0.07346,0.277635,3.779403
+clase=PB-plus & dia=finde & lead=8-30d & millas=altas,RES=cambio,4,0.00216,0.00778,0.07346,0.277635,3.779403
+dia=finde & millas=altas & nivel=Oro,RES=cambio,3,0.00266,0.00968,0.07346,0.274793,3.740721
+clase=PB-plus & dia=finde & nivel=Oro,RES=cambio,3,0.0023,0.00838,0.07346,0.274463,3.736224
+clase=PB-plus & dia=lun_vie & hist=bajo,RES=cambio,3,0.00292,0.01066,0.07346,0.273921,3.728848
+hist=bajo & nivel=Platino,RES=cambio,2,0.00254,0.0093,0.07346,0.273118,3.717918
+clase=PB-top & hist=bajo & nivel=Platino,RES=cambio,3,0.00208,0.00762,0.07346,0.272966,3.715844
+clase=PB-top & hist=bajo & millas=altas & nivel=Platino,RES=cambio,4,0.00208,0.00762,0.07346,0.272966,3.715844
+hist=bajo & millas=altas & nivel=Platino,RES=cambio,3,0.00252,0.00928,0.07346,0.271552,3.696593
+clase=PB-top & hist=bajo,RES=cambio,2,0.00432,0.016,0.07346,0.27,3.67547
+dia=finde & nivel=Oro,RES=cambio,2,0.0028,0.01044,0.07346,0.268199,3.650956
+dia=lun_vie & hist=alto & millas=altas & temp=baja,RES=cambio,4,0.00264,0.00986,0.07346,0.267748,3.64482
+clase=PB-top & hist=bajo & millas=altas,RES=cambio,3,0.00322,0.01204,0.07346,0.267442,3.640646
+clase=PB-plus & hist=bajo & temp=baja,RES=cambio,3,0.0028,0.01136,0.07346,0.246479,3.35528
+clase=PB-plus & lead=<=7d,RES=cambio,2,0.0031,0.01278,0.07346,0.242567,3.302022
+clase=PB-top & hist=bajo & temp=alta,RES=cambio,3,0.00234,0.00982,0.07346,0.238289,3.243795
+dia=lun_vie & franja=tarde & hist=alto & millas=altas,RES=cambio,4,0.00262,0.01102,0.07346,0.23775,3.236449
+clase=PB-top & hist=bajo & lead=8-30d,RES=cambio,3,0.00262,0.01104,0.07346,0.237319,3.230586
+clase=PB-plus & hist=bajo & millas=altas,RES=cambio,3,0.00438,0.01872,0.07346,0.233974,3.185058
+clase=PB-plus & franja=manana & hist=bajo,RES=cambio,3,0.00226,0.00972,0.07346,0.23251,3.165128
+dia=lun_vie & hist=alto & lead=8-30d & millas=altas,RES=cambio,4,0.00292,0.01256,0.07346,0.232484,3.164771
+franja=tarde & hist=alto & millas=altas & temp=baja,RES=cambio,4,0.00206,0.00888,0.07346,0.231982,3.157936
+hist=alto & lead=8-30d & millas=altas & temp=baja,RES=cambio,4,0.00366,0.01586,0.07346,0.230769,3.141427
+franja=tarde & hist=alto & lead=8-30d & millas=altas,RES=cambio,4,0.00308,0.01346,0.07346,0.228826,3.114976
+clase=PB-plus & hist=bajo,RES=cambio,2,0.00704,0.03096,0.07346,0.22739,3.095429
+clase=PB-plus & hist=bajo & nivel=Oro,RES=cambio,3,0.00286,0.01258,0.07346,0.227345,3.094813
+hist=bajo & nivel=Oro,RES=cambio,2,0.00364,0.01602,0.07346,0.227216,3.093057
+hist=bajo & millas=altas & nivel=Oro,RES=cambio,3,0.00338,0.01502,0.07346,0.225033,3.063345
+clase=PB-plus & hist=bajo & lead=8-30d & millas=altas,RES=cambio,4,0.00278,0.01236,0.07346,0.224919,3.06179
+clase=PB-plus & hist=bajo & millas=altas & temp=alta,RES=cambio,4,0.00264,0.01186,0.07346,0.222597,3.030179
+clase=PB-plus & hist=bajo & millas=altas & nivel=Oro,RES=cambio,4,0.00262,0.0118,0.07346,0.222034,3.022514
+franja=manana & hist=alto & millas=altas & temp=baja,RES=cambio,4,0.0023,0.0105,0.07346,0.219048,2.981862
+dia=lun_vie & hist=alto & millas=altas,RES=cambio,3,0.0053,0.02432,0.07346,0.217928,2.966616
+hist=bajo & lead=8-30d & millas=altas & nivel=Oro,RES=cambio,4,0.00226,0.01038,0.07346,0.217726,2.963877
+clase=PB-plus & hist=bajo & temp=alta,RES=cambio,3,0.00424,0.0196,0.07346,0.216327,2.944821
+hist=bajo & lead=8-30d & nivel=Oro,RES=cambio,3,0.00238,0.01102,0.07346,0.215971,2.93998
+clase=PB-plus & franja=tarde & hist=bajo,RES=cambio,3,0.00224,0.01038,0.07346,0.2158,2.937648
+hist=bajo & millas=altas & nivel=Oro & temp=alta,RES=cambio,4,0.00202,0.00938,0.07346,0.215352,2.931552
+hist=alto & millas=altas & temp=baja,RES=cambio,3,0.0065,0.03036,0.07346,0.214097,2.914477
+hist=bajo & nivel=Oro & temp=alta,RES=cambio,3,0.00212,0.01002,0.07346,0.211577,2.880164
+clase=PB-plus & hist=bajo & lead=8-30d,RES=cambio,3,0.00438,0.02072,0.07346,0.21139,2.87762
+dia=mar_mie_jue & hist=alto & lead=8-30d & millas=altas & temp=alta,RES=cambio,5,0.00256,0.01224,0.07346,0.20915,2.847132
+hist=alto & lead=8-30d & millas=altas,RES=cambio,3,0.00888,0.04266,0.07346,0.208158,2.833617
+clase=PB-plus & dia=mar_mie_jue & hist=bajo,RES=cambio,3,0.00254,0.01226,0.07346,0.207178,2.820281
+dia=mar_mie_jue & hist=alto & lead=8-30d & millas=altas,RES=cambio,4,0.00376,0.0182,0.07346,0.206593,2.812325
+franja=manana & hist=alto & lead=8-30d & millas=altas,RES=cambio,4,0.00308,0.01502,0.07346,0.20506,2.79145
+clase=PB-plus & hist=bajo & lead=8-30d & temp=alta,RES=cambio,4,0.00262,0.0129,0.07346,0.203101,2.76478
+franja=tarde & hist=alto & millas=altas,RES=cambio,3,0.00528,0.02604,0.07346,0.202765,2.760209
+dia=mar_mie_jue & franja=manana & hist=alto & millas=altas,RES=cambio,4,0.00246,0.0123,0.07346,0.2,2.72257
+dia=mar_mie_jue & hist=alto & millas=altas & temp=baja,RES=cambio,4,0.00224,0.01136,0.07346,0.197183,2.684224
+franja=manana & hist=alto & millas=altas,RES=cambio,3,0.00542,0.02752,0.07346,0.196948,2.681019
+hist=alto & lead=8-30d & millas=altas & temp=alta,RES=cambio,4,0.00522,0.0268,0.07346,0.194776,2.651458
+hist=alto & millas=altas,RES=cambio,2,0.01536,0.0802,0.07346,0.191521,2.607149
+dia=mar_mie_jue & hist=alto & millas=altas,RES=cambio,3,0.00636,0.03352,0.07346,0.189737,2.582868
+franja=tarde & hist=alto & millas=altas & temp=alta,RES=cambio,4,0.00322,0.01716,0.07346,0.187646,2.554393
+dia=mar_mie_jue & hist=alto & millas=altas & temp=alta,RES=cambio,4,0.00412,0.02216,0.07346,0.185921,2.530909
+dia=finde & hist=alto & lead=8-30d & millas=altas,RES=cambio,4,0.0022,0.0119,0.07346,0.184874,2.516661
+dia=lun_vie & hist=alto & millas=altas & temp=alta,RES=cambio,4,0.00266,0.01446,0.07346,0.183956,2.504162
+franja=manana & hist=alto & millas=altas & temp=alta,RES=cambio,4,0.00312,0.01702,0.07346,0.183314,2.495423
+franja=noche & hist=alto & millas=altas,RES=cambio,3,0.00266,0.0148,0.07346,0.17973,2.446634
+dia=lun_vie & lead=8-30d & millas=altas & temp=baja,RES=cambio,4,0.0032,0.01794,0.07346,0.178372,2.428156
+hist=alto & millas=altas & temp=alta,RES=cambio,3,0.00886,0.04984,0.07346,0.177769,2.419941
+franja=madrugada & hist=alto,RES=noshow,2,0.00206,0.04062,0.02104,0.050714,2.410358
+dia=lun_vie & hist=alto & lead=8-30d & temp=baja,RES=cambio,4,0.00324,0.01838,0.07346,0.176279,2.399654
+dia=lun_vie & franja=tarde & hist=alto & temp=baja,RES=cambio,4,0.0024,0.01418,0.07346,0.169252,2.304009
+franja=madrugada & hist=alto & millas=altas,RES=cambio,3,0.002,0.01184,0.07346,0.168919,2.299468
+dia=finde & hist=alto & millas=altas,RES=cambio,3,0.0037,0.02236,0.07346,0.165474,2.252574
+dia=lun_vie & franja=tarde & lead=8-30d & millas=altas,RES=cambio,4,0.0034,0.02102,0.07346,0.161751,2.201888
+franja=tarde & hist=alto & lead=8-30d & temp=baja,RES=cambio,4,0.00244,0.01512,0.07346,0.161376,2.196783
+dia=lun_vie & hist=alto & temp=baja,RES=cambio,3,0.00586,0.03652,0.07346,0.16046,2.184318
+dia=lun_vie & franja=tarde & hist=alto & lead=8-30d,RES=cambio,4,0.00308,0.0192,0.07346,0.160417,2.183728
+dia=lun_vie & franja=tarde & millas=altas & temp=baja,RES=cambio,4,0.00206,0.0129,0.07346,0.15969,2.173835
+franja=tarde & lead=8-30d & millas=altas & temp=baja,RES=cambio,4,0.00238,0.01498,0.07346,0.158879,2.162789
+dia=lun_vie & millas=altas & temp=baja,RES=cambio,3,0.0055,0.03466,0.07346,0.158684,2.160147
+dia=finde & hist=alto & millas=altas & temp=alta,RES=cambio,4,0.00208,0.01322,0.07346,0.157337,2.14181
+dia=lun_vie & hist=alto & lead=8-30d,RES=cambio,3,0.0068,0.04326,0.07346,0.157189,2.139792
+dia=lun_vie & franja=manana & millas=altas & temp=baja,RES=cambio,4,0.00202,0.01292,0.07346,0.156347,2.128325
+hist=alto & lead=<=7d,RES=cambio,2,0.00328,0.02098,0.07346,0.156339,2.128224
+dia=lun_vie & lead=8-30d & millas=altas,RES=cambio,3,0.00722,0.04628,0.07346,0.156007,2.123699
+dia=lun_vie & franja=manana & hist=alto & temp=baja,RES=cambio,4,0.00204,0.01316,0.07346,0.155015,2.110199
+hist=alto & lead=8-30d & temp=baja,RES=cambio,3,0.00796,0.05242,0.07346,0.15185,2.067117
+hist=alto & lead=31-90d & millas=altas,RES=cambio,3,0.00424,0.02802,0.07346,0.15132,2.059903
+dia=lun_vie & franja=manana & hist=alto,RES=cambio,3,0.00308,0.0205,0.07346,0.150244,2.045248
+dia=lun_vie & franja=tarde & lead=8-30d & millas=altas & temp=alta,RES=cambio,5,0.0021,0.01406,0.07346,0.14936,2.033214
+dia=lun_vie & franja=manana & millas=altas,RES=cambio,3,0.0031,0.02094,0.07346,0.148042,2.015274
+franja=manana & hist=alto & lead=8-30d & temp=baja,RES=cambio,4,0.0027,0.01834,0.07346,0.147219,2.004073
+lead=8-30d & millas=altas & temp=baja,RES=cambio,3,0.0079,0.0541,0.07346,0.146026,1.987828
+franja=madrugada & hist=alto & lead=8-30d,RES=cambio,3,0.0029,0.01992,0.07346,0.145582,1.98179
+dia=mar_mie_jue & hist=alto & lead=8-30d & temp=baja,RES=cambio,4,0.0027,0.0186,0.07346,0.145161,1.976059
+franja=tarde & hist=alto & temp=baja,RES=cambio,3,0.0044,0.03038,0.07346,0.144832,1.971578
+franja=tarde & hist=alto & lead=8-30d,RES=cambio,3,0.0063,0.0436,0.07346,0.144495,1.966994
+franja=manana & lead=8-30d & millas=altas & temp=baja,RES=cambio,4,0.00272,0.01886,0.07346,0.144221,1.963253
+lead=<=7d & millas=altas,RES=cambio,2,0.00368,0.02568,0.07346,0.143302,1.950751
+dia=lun_vie & franja=tarde & millas=altas,RES=cambio,3,0.0058,0.0405,0.07346,0.14321,1.949495
+dia=lun_vie & hist=alto & lead=8-30d & temp=alta,RES=cambio,4,0.00356,0.02488,0.07346,0.143087,1.947819
+franja=madrugada & hist=alto & temp=baja,RES=cambio,3,0.00272,0.01902,0.07346,0.143007,1.946738
+clase=plus & franja=madrugada,RES=noshow,2,0.00216,0.05276,0.02104,0.04094,1.945823
+franja=manana & hist=alto & temp=baja,RES=cambio,3,0.0054,0.03782,0.07346,0.142782,1.943665
+dia=lun_vie & hist=alto,RES=cambio,2,0.01288,0.0903,0.07346,0.142636,1.941678
+franja=tarde & lead=8-30d & millas=altas,RES=cambio,3,0.0068,0.04776,0.07346,0.142379,1.938178
+hist=alto & temp=baja,RES=cambio,2,0.01508,0.10606,0.07346,0.142184,1.935525
+dia=lun_vie & lead=8-30d & millas=altas & temp=alta,RES=cambio,4,0.00402,0.02834,0.07346,0.141849,1.930969
+dia=lun_vie & franja=madrugada & hist=alto,RES=cambio,3,0.00236,0.01664,0.07346,0.141827,1.930669
+hist=alto & lead=8-30d,RES=cambio,2,0.01948,0.13776,0.07346,0.141405,1.92493
+dia=lun_vie & franja=tarde & hist=alto,RES=cambio,3,0.00582,0.04116,0.07346,0.141399,1.924849
+dia=mar_mie_jue & franja=madrugada,RES=noshow,2,0.00222,0.05508,0.02104,0.040305,1.915637
+hist=alto & lead=8-30d & nivel=Plata & temp=baja,RES=cambio,4,0.00224,0.01592,0.07346,0.140704,1.915376
+dia=lun_vie & millas=altas,RES=cambio,2,0.0125,0.08914,0.07346,0.140229,1.908914
+hist=medio & lead=8-30d & millas=altas & temp=alta,RES=cambio,4,0.00372,0.02654,0.07346,0.140166,1.908056
+dia=mar_mie_jue & franja=tarde & lead=8-30d & millas=altas,RES=cambio,4,0.00244,0.01744,0.07346,0.139908,1.90455
+hist=alto & lead=31-90d & millas=altas & temp=alta,RES=cambio,4,0.0024,0.01716,0.07346,0.13986,1.903895
+franja=noche & hist=alto & lead=8-30d & temp=alta,RES=cambio,4,0.00234,0.01674,0.07346,0.139785,1.902872
+franja=noche & hist=alto & lead=8-30d,RES=cambio,3,0.00362,0.0259,0.07346,0.139768,1.902646
+dia=lun_vie & franja=madrugada,RES=noshow,2,0.00238,0.05968,0.02104,0.039879,1.895407
+dia=lun_vie & hist=alto & nivel=Plata,RES=cambio,3,0.0037,0.02664,0.07346,0.138889,1.890674
+franja=madrugada & lead=31-90d,RES=noshow,2,0.00238,0.05988,0.02104,0.039746,1.889076
+dia=lun_vie & hist=medio & millas=altas & temp=alta,RES=cambio,4,0.00222,0.016,0.07346,0.13875,1.888783
+franja=tarde & millas=altas & temp=baja,RES=cambio,3,0.00398,0.02882,0.07346,0.138099,1.879915
+dia=mar_mie_jue & hist=alto & lead=8-30d,RES=cambio,3,0.00794,0.0575,0.07346,0.138087,1.879757
+franja=manana & hist=alto & lead=8-30d,RES=cambio,3,0.00666,0.04834,0.07346,0.137774,1.875498
+franja=madrugada & temp=alta,RES=noshow,2,0.00306,0.07766,0.02104,0.039403,1.872744
+hist=medio & lead=8-30d & millas=altas,RES=cambio,3,0.0057,0.0418,0.07346,0.136364,1.856298
+dia=finde & hist=alto & temp=baja,RES=cambio,3,0.00428,0.0314,0.07346,0.136306,1.85551
+franja=noche & hist=alto & temp=baja,RES=cambio,3,0.00256,0.01884,0.07346,0.135881,1.849729
+franja=tarde & hist=alto & lead=8-30d & temp=alta,RES=cambio,4,0.00386,0.02848,0.07346,0.135534,1.845
+dia=lun_vie & franja=tarde & millas=altas & temp=alta,RES=cambio,4,0.00374,0.0276,0.07346,0.135507,1.84464
+franja=madrugada,RES=noshow,1,0.00572,0.14782,0.02104,0.038696,1.83915
+franja=madrugada & lead=8-30d & millas=altas,RES=cambio,3,0.00298,0.02206,0.07346,0.135086,1.838907
+hist=alto & lead=8-30d & temp=alta,RES=cambio,3,0.01152,0.08534,0.07346,0.134989,1.837591
+lead=8-30d & millas=altas,RES=cambio,2,0.02,0.1482,0.07346,0.134953,1.837092
+franja=tarde & lead=8-30d & millas=altas & temp=alta,RES=cambio,4,0.00442,0.03278,0.07346,0.134838,1.835534
+dia=mar_mie_jue & hist=alto & lead=8-30d & temp=alta,RES=cambio,4,0.00524,0.0389,0.07346,0.134704,1.83371
+dia=lun_vie & hist=alto & millas=altas & nivel=Plata,RES=cambio,4,0.00216,0.0161,0.07346,0.134161,1.82632
+dia=mar_mie_jue & franja=tarde & hist=alto & lead=8-30d,RES=cambio,4,0.00218,0.01626,0.07346,0.134071,1.825093
+lead=<=7d & millas=altas & temp=alta,RES=cambio,3,0.00216,0.01612,0.07346,0.133995,1.824054
+dia=finde & franja=manana & hist=alto & lead=8-30d,RES=cambio,4,0.00218,0.01628,0.07346,0.133907,1.822851
+dia=mar_mie_jue & hist=medio & lead=8-30d & millas=altas,RES=cambio,4,0.00234,0.01748,0.07346,0.133867,1.822315
+dia=mar_mie_jue & lead=8-30d & millas=altas & temp=alta,RES=cambio,4,0.00548,0.04128,0.07346,0.132752,1.807132
+dia=lun_vie & hist=alto & nivel=Plata & temp=alta,RES=cambio,4,0.00212,0.01598,0.07346,0.132666,1.80596
+franja=madrugada & temp=baja,RES=noshow,2,0.00266,0.07016,0.02104,0.037913,1.801965
+dia=mar_mie_jue & lead=8-30d & millas=altas,RES=cambio,3,0.00816,0.06168,0.07346,0.132296,1.800922
+franja=noche & millas=altas & temp=baja,RES=cambio,3,0.00246,0.0186,0.07346,0.132258,1.800409
+franja=manana & millas=altas & temp=baja,RES=cambio,3,0.00502,0.03798,0.07346,0.132175,1.799276
+franja=manana & hist=alto & lead=8-30d & temp=alta,RES=cambio,4,0.00396,0.03,0.07346,0.132,1.796896
+millas=altas & temp=baja,RES=cambio,2,0.01394,0.10596,0.07346,0.131559,1.790894
+franja=noche & lead=8-30d & millas=altas,RES=cambio,3,0.00364,0.02768,0.07346,0.131503,1.790129
+dia=mar_mie_jue & lead=8-30d & millas=altas & temp=baja,RES=cambio,4,0.00268,0.0204,0.07346,0.131373,1.788355
+franja=madrugada & hist=alto,RES=cambio,2,0.00532,0.04062,0.07346,0.13097,1.782875
+dia=finde & hist=alto & lead=8-30d & temp=baja,RES=cambio,4,0.00202,0.01544,0.07346,0.130829,1.780956
+dia=lun_vie & hist=alto & temp=alta,RES=cambio,3,0.00702,0.05378,0.07346,0.130532,1.77691
+dia=mar_mie_jue & franja=manana & hist=alto & lead=8-30d,RES=cambio,4,0.00284,0.02176,0.07346,0.130515,1.776677
+dia=lun_vie & hist=medio & millas=altas,RES=cambio,3,0.00332,0.02544,0.07346,0.130503,1.77652
+franja=manana & lead=8-30d & millas=altas,RES=cambio,3,0.00658,0.0507,0.07346,0.129783,1.766717
+dia=mar_mie_jue & hist=alto & temp=baja,RES=cambio,3,0.00494,0.03814,0.07346,0.129523,1.763175
+franja=noche & lead=8-30d & millas=altas & temp=alta,RES=cambio,4,0.00232,0.01802,0.07346,0.128746,1.752598
+lead=8-30d & millas=altas & temp=alta,RES=cambio,3,0.0121,0.0941,0.07346,0.128587,1.75043
+dia=lun_vie & millas=altas & temp=alta,RES=cambio,3,0.007,0.05448,0.07346,0.128488,1.749081
+dia=finde & lead=8-30d & millas=altas & temp=baja,RES=cambio,4,0.00202,0.01576,0.07346,0.128173,1.744794
+dia=finde & hist=alto & lead=8-30d,RES=cambio,3,0.00474,0.037,0.07346,0.128108,1.743917
+franja=tarde & hist=alto,RES=cambio,2,0.0117,0.09134,0.07346,0.128093,1.743709
+dia=lun_vie & hist=alto & millas=medias,RES=cambio,3,0.00324,0.02542,0.07346,0.127459,1.735076
+franja=tarde & hist=medio & millas=altas & temp=alta,RES=cambio,4,0.0023,0.0181,0.07346,0.127072,1.72981
+franja=manana & hist=alto,RES=cambio,2,0.01248,0.09822,0.07346,0.127062,1.729672
+hist=alto & lead=8-30d & nivel=Plata,RES=cambio,3,0.0053,0.04178,0.07346,0.126855,1.726858
+hist=alto,RES=cambio,1,0.03596,0.28362,0.07346,0.126789,1.725965
+dia=lun_vie & franja=tarde & hist=alto & temp=alta,RES=cambio,4,0.00342,0.02698,0.07346,0.126761,1.725573
+dia=mar_mie_jue & franja=manana & lead=8-30d & millas=altas,RES=cambio,4,0.00284,0.0225,0.07346,0.126222,1.718244
+dia=finde & hist=alto & lead=8-30d & temp=alta,RES=cambio,4,0.00272,0.02156,0.07346,0.12616,1.717391
+dia=mar_mie_jue & franja=manana & hist=alto & lead=8-30d & temp=alta,RES=cambio,5,0.00204,0.01622,0.07346,0.125771,1.712097
+franja=tarde & millas=altas,RES=cambio,2,0.01148,0.09162,0.07346,0.1253,1.705692
+franja=tarde & hist=medio & millas=altas,RES=cambio,3,0.00328,0.02618,0.07346,0.125286,1.705506
+dia=finde & franja=manana & hist=alto,RES=cambio,3,0.00434,0.03468,0.07346,0.125144,1.703569
+clase=top & hist=alto & temp=baja,RES=cambio,3,0.00232,0.01856,0.07346,0.125,1.701606
+dia=mar_mie_jue & franja=noche & millas=altas,RES=cambio,3,0.00296,0.02384,0.07346,0.124161,1.690186
+franja=manana & hist=alto & nivel=Plata,RES=cambio,3,0.00368,0.02992,0.07346,0.122995,1.674308
+franja=madrugada & lead=8-30d,RES=noshow,2,0.00256,0.0727,0.02104,0.035213,1.673631
+hist=alto & lead=8-30d & millas=medias,RES=cambio,3,0.0045,0.03674,0.07346,0.122482,1.667333
+dia=mar_mie_jue & franja=manana & lead=8-30d & millas=altas & temp=alta,RES=cambio,5,0.002,0.01636,0.07346,0.122249,1.664163
+hist=alto & millas=sin_millas & temp=baja,RES=cambio,3,0.002,0.01638,0.07346,0.1221,1.662131
+dia=mar_mie_jue & millas=altas & temp=baja,RES=cambio,3,0.00478,0.03924,0.07346,0.121814,1.658242
+hist=alto & millas=medias & temp=baja,RES=cambio,3,0.00362,0.02976,0.07346,0.12164,1.655864
+hist=alto & millas=medias & nivel=Azul & temp=baja,RES=cambio,4,0.00232,0.01908,0.07346,0.121593,1.655231
+franja=manana & lead=8-30d & millas=altas & temp=alta,RES=cambio,4,0.00386,0.03184,0.07346,0.121231,1.650302
+dia=mar_mie_jue & hist=alto & lead=8-30d & nivel=Plata,RES=cambio,4,0.0021,0.01734,0.07346,0.121107,1.648615
+franja=noche & millas=altas,RES=cambio,2,0.00634,0.0524,0.07346,0.120992,1.647051
+franja=noche & hist=alto,RES=cambio,2,0.00646,0.05344,0.07346,0.120883,1.645565
+franja=madrugada & hist=alto & nivel=Azul,RES=cambio,3,0.00246,0.02036,0.07346,0.120825,1.644775
+dia=mar_mie_jue & franja=noche & hist=alto,RES=cambio,3,0.00292,0.0242,0.07346,0.120661,1.642542
+franja=madrugada & millas=altas & temp=baja,RES=cambio,3,0.00248,0.02056,0.07346,0.120623,1.642017
+franja=manana & hist=alto & nivel=Plata & temp=alta,RES=cambio,4,0.00224,0.01858,0.07346,0.12056,1.641162
+franja=madrugada & nivel=Azul,RES=noshow,2,0.00256,0.0742,0.02104,0.034501,1.639798
+franja=madrugada & hist=alto & temp=alta,RES=cambio,3,0.0026,0.0216,0.07346,0.12037,1.638584
+hist=alto & lead=8-30d & millas=altas & nivel=Plata,RES=cambio,4,0.00314,0.0261,0.07346,0.120307,1.637715
+hist=alto & millas=altas & nivel=Plata & temp=baja,RES=cambio,4,0.0024,0.01996,0.07346,0.12024,1.636816
+franja=tarde & hist=alto & millas=altas & nivel=Plata,RES=cambio,4,0.00204,0.017,0.07346,0.12,1.633542
+franja=madrugada & hist=bajo,RES=noshow,2,0.00218,0.06346,0.02104,0.034352,1.632716
+dia=mar_mie_jue & hist=alto,RES=cambio,2,0.01384,0.11546,0.07346,0.119868,1.63175
+franja=tarde & hist=alto & temp=alta,RES=cambio,3,0.0073,0.06096,0.07346,0.119751,1.630148
+millas=altas,RES=cambio,1,0.03394,0.28374,0.07346,0.119617,1.628322
+hist=alto & nivel=Plata & temp=baja,RES=cambio,3,0.00388,0.03248,0.07346,0.119458,1.626166
+franja=tarde & millas=altas & temp=alta,RES=cambio,3,0.0075,0.0628,0.07346,0.119427,1.625739
+franja=manana & hist=alto & millas=altas & nivel=Plata,RES=cambio,4,0.00212,0.01776,0.07346,0.119369,1.624957
+dia=finde & hist=alto,RES=cambio,2,0.00924,0.07786,0.07346,0.118675,1.615499
+dia=mar_mie_jue & franja=tarde & hist=alto,RES=cambio,3,0.00392,0.03312,0.07346,0.118357,1.611183
+hist=alto & lead=8-30d & nivel=Plata & temp=alta,RES=cambio,4,0.00306,0.02586,0.07346,0.118329,1.610801
+dia=finde & franja=manana & lead=8-30d & millas=altas,RES=cambio,4,0.00206,0.01744,0.07346,0.118119,1.60794
+dia=mar_mie_jue & franja=tarde & millas=altas,RES=cambio,3,0.00394,0.03346,0.07346,0.117753,1.602948
+hist=alto & temp=alta,RES=cambio,2,0.02088,0.17756,0.07346,0.117594,1.60079
+dia=mar_mie_jue & franja=manana & hist=alto,RES=cambio,3,0.00506,0.04304,0.07346,0.117565,1.600396
+franja=manana & hist=alto & temp=alta,RES=cambio,3,0.00708,0.0604,0.07346,0.117219,1.595679
+hist=alto & lead=8-30d & nivel=NoSocio,RES=cambio,3,0.00222,0.01894,0.07346,0.117212,1.595593
+hist=alto & lead=8-30d & millas=sin_millas & nivel=NoSocio,RES=cambio,4,0.00222,0.01894,0.07346,0.117212,1.595593
+franja=manana & millas=altas,RES=cambio,2,0.01134,0.0974,0.07346,0.116427,1.584905
+hist=alto & lead=8-30d & millas=sin_millas,RES=cambio,3,0.00258,0.02216,0.07346,0.116426,1.58489
+dia=mar_mie_jue & hist=medio & millas=altas & temp=alta,RES=cambio,4,0.00258,0.02216,0.07346,0.116426,1.58489
+dia=mar_mie_jue & franja=tarde & hist=alto & temp=alta,RES=cambio,4,0.00242,0.02082,0.07346,0.116234,1.582281
+hist=alto & lead=8-30d & millas=medias & temp=alta,RES=cambio,4,0.00258,0.02224,0.07346,0.116007,1.579189
+franja=tarde & hist=alto & millas=medias,RES=cambio,3,0.00296,0.02554,0.07346,0.115897,1.577684
+dia=mar_mie_jue & millas=altas,RES=cambio,2,0.01348,0.11662,0.07346,0.115589,1.573497
+franja=tarde & hist=alto & nivel=Plata,RES=cambio,3,0.00314,0.02726,0.07346,0.115187,1.568025
+hist=medio & millas=altas & temp=alta,RES=cambio,3,0.00586,0.05088,0.07346,0.115173,1.567832
+dia=mar_mie_jue & hist=alto & temp=alta,RES=cambio,3,0.0089,0.07732,0.07346,0.115106,1.566921
+hist=medio & millas=altas,RES=cambio,2,0.00932,0.08098,0.07346,0.11509,1.566705
+hist=medio & millas=altas & temp=baja,RES=cambio,3,0.00346,0.0301,0.07346,0.11495,1.564799
+dia=finde & lead=8-30d & millas=altas,RES=cambio,3,0.00462,0.04024,0.07346,0.114811,1.562907
+franja=noche & millas=altas & temp=alta,RES=cambio,3,0.00388,0.0338,0.07346,0.114793,1.562659
+dia=lun_vie & hist=alto & lead=31-90d,RES=cambio,3,0.00434,0.03784,0.07346,0.114693,1.561305
+dia=finde & franja=manana & hist=alto & temp=alta,RES=cambio,4,0.00244,0.0213,0.07346,0.114554,1.559406
+dia=finde & millas=altas & temp=baja,RES=cambio,3,0.00366,0.03206,0.07346,0.114161,1.554056
+hist=alto & lead=31-90d & temp=baja,RES=cambio,3,0.00482,0.04244,0.07346,0.113572,1.54604
+dia=mar_mie_jue & franja=manana & hist=alto & temp=alta,RES=cambio,4,0.0036,0.03176,0.07346,0.11335,1.543018
+dia=lun_vie & hist=bajo & lead=8-30d & millas=altas,RES=cambio,4,0.00232,0.02048,0.07346,0.113281,1.542081
+dia=mar_mie_jue & hist=alto & millas=altas & nivel=Plata,RES=cambio,4,0.00246,0.02174,0.07346,0.113155,1.540369
+hist=alto & millas=altas & nivel=Plata,RES=cambio,3,0.00602,0.05322,0.07346,0.113115,1.539823
+franja=madrugada & millas=altas,RES=cambio,2,0.00478,0.04232,0.07346,0.112949,1.537557
+hist=alto & nivel=Plata,RES=cambio,2,0.00976,0.08644,0.07346,0.112911,1.537036
+franja=noche & hist=alto & temp=alta,RES=cambio,3,0.0039,0.0346,0.07346,0.112717,1.534396
+dia=lun_vie & franja=tarde & hist=alto & lead=31-90d,RES=cambio,4,0.00202,0.01794,0.07346,0.112598,1.532774
+millas=altas & temp=alta,RES=cambio,2,0.02,0.17778,0.07346,0.112499,1.531427
+dia=mar_mie_jue & millas=altas & temp=alta,RES=cambio,3,0.0087,0.07738,0.07346,0.112432,1.530522
+dia=mar_mie_jue & franja=manana & millas=altas,RES=cambio,3,0.00482,0.04294,0.07346,0.11225,1.528038
+dia=mar_mie_jue & hist=medio & millas=altas,RES=cambio,3,0.00376,0.03366,0.07346,0.111705,1.520627
+dia=mar_mie_jue & franja=tarde & millas=altas & temp=alta,RES=cambio,4,0.00236,0.02118,0.07346,0.111426,1.516824
+hist=alto & millas=medias & nivel=Plata,RES=cambio,3,0.0031,0.02786,0.07346,0.111271,1.514711
+dia=lun_vie & hist=alto & nivel=Azul & temp=baja,RES=cambio,4,0.0021,0.0189,0.07346,0.111111,1.512539
+dia=lun_vie & hist=alto & lead=31-90d & temp=alta,RES=cambio,4,0.0026,0.02352,0.07346,0.110544,1.504822
+dia=lun_vie & lead=<=7d,RES=cambio,2,0.00264,0.02404,0.07346,0.109817,1.494922
+dia=lun_vie & franja=tarde & lead=8-30d & temp=baja,RES=cambio,4,0.0025,0.02286,0.07346,0.109361,1.488719
+hist=alto & nivel=Plata & temp=alta,RES=cambio,3,0.00588,0.05396,0.07346,0.10897,1.483387
+hist=alto & millas=medias,RES=cambio,2,0.00862,0.07916,0.07346,0.108893,1.482349
+hist=alto & millas=altas & nivel=Plata & temp=alta,RES=cambio,4,0.00362,0.03326,0.07346,0.108839,1.481615
+dia=lun_vie & lead=31-90d & millas=altas,RES=cambio,3,0.00358,0.03294,0.07346,0.108682,1.479478
+hist=alto & nivel=Azul & temp=baja,RES=cambio,3,0.00582,0.0536,0.07346,0.108582,1.478112
+dia=mar_mie_jue & franja=manana & millas=altas & temp=alta,RES=cambio,4,0.00334,0.03084,0.07346,0.108301,1.474284
+lead=<=7d & temp=baja,RES=cambio,2,0.0029,0.0269,0.07346,0.107807,1.467556
+dia=lun_vie & hist=alto,RES=noshow,2,0.00278,0.0903,0.02104,0.030786,1.463226
+dia=finde & hist=alto & temp=alta,RES=cambio,3,0.00496,0.04646,0.07346,0.106759,1.453288
+franja=manana & millas=altas & temp=alta,RES=cambio,3,0.00632,0.05942,0.07346,0.106361,1.447883
+dia=finde & lead=8-30d & millas=altas & temp=alta,RES=cambio,4,0.0026,0.02448,0.07346,0.106209,1.445809
+franja=manana & hist=alto & millas=medias,RES=cambio,3,0.00296,0.02796,0.07346,0.105866,1.441132
+dia=finde & hist=alto & millas=medias,RES=cambio,3,0.00224,0.02116,0.07346,0.10586,1.441058
+franja=madrugada & millas=altas & temp=alta,RES=cambio,3,0.0023,0.02176,0.07346,0.105699,1.438858
+franja=manana & hist=alto & lead=31-90d,RES=cambio,3,0.00418,0.03956,0.07346,0.105662,1.438365
+dia=mar_mie_jue & hist=alto & nivel=Azul & temp=baja,RES=cambio,4,0.002,0.019,0.07346,0.105263,1.432932
+lead=31-90d & millas=altas & temp=baja,RES=cambio,3,0.0042,0.04002,0.07346,0.104948,1.428635
+dia=mar_mie_jue & hist=alto & nivel=Plata & temp=alta,RES=cambio,4,0.0025,0.02388,0.07346,0.10469,1.425131
+dia=lun_vie & hist=alto & millas=bajas,RES=cambio,3,0.00268,0.0256,0.07346,0.104688,1.425095
+dia=mar_mie_jue & hist=alto & nivel=Plata,RES=cambio,3,0.0037,0.03574,0.07346,0.103525,1.409277
+franja=tarde & hist=alto & lead=31-90d,RES=cambio,3,0.004,0.03876,0.07346,0.103199,1.404835
+dia=lun_vie & lead=8-30d & temp=baja,RES=cambio,3,0.00644,0.06262,0.07346,0.102843,1.39998
+dia=lun_vie & franja=manana & lead=8-30d & temp=baja,RES=cambio,4,0.0024,0.02334,0.07346,0.102828,1.399779
+dia=lun_vie & hist=alto & lead=8-30d & nivel=Azul,RES=cambio,4,0.00216,0.02106,0.07346,0.102564,1.39619
+clase=top & hist=alto,RES=cambio,2,0.00524,0.05118,0.07346,0.102384,1.393735
+dia=finde & hist=medio & millas=altas,RES=cambio,3,0.00224,0.02188,0.07346,0.102377,1.393637
+franja=manana & hist=medio & millas=altas,RES=cambio,3,0.00282,0.0276,0.07346,0.102174,1.390878
+clase=plus & hist=alto & nivel=Azul & temp=baja,RES=cambio,4,0.00214,0.02096,0.07346,0.102099,1.389862
+dia=finde & millas=altas,RES=cambio,2,0.00796,0.07798,0.07346,0.102077,1.389565
+dia=finde & franja=manana & millas=altas,RES=cambio,3,0.00342,0.03352,0.07346,0.102029,1.388901
+clase=top & hist=alto & lead=31-90d,RES=cambio,3,0.00212,0.02078,0.07346,0.102021,1.388799
+dia=lun_vie & hist=alto & nivel=Azul,RES=cambio,3,0.0047,0.04632,0.07346,0.101468,1.381269
+clase=plus & hist=alto & temp=baja,RES=cambio,3,0.00384,0.03788,0.07346,0.101373,1.379972
+hist=alto & nivel=NoSocio,RES=cambio,2,0.00394,0.03888,0.07346,0.101337,1.379492
+hist=alto & millas=sin_millas & nivel=NoSocio,RES=cambio,3,0.00394,0.03888,0.07346,0.101337,1.379492
+dia=lun_vie & hist=alto & millas=bajas & nivel=Azul,RES=cambio,4,0.00242,0.0239,0.07346,0.101255,1.378372
+hist=alto & millas=medias & temp=alta,RES=cambio,3,0.005,0.0494,0.07346,0.101215,1.377819
+dia=lun_vie & lead=31-90d & millas=altas & temp=alta,RES=cambio,4,0.00202,0.01998,0.07346,0.101101,1.376274
+franja=tarde & hist=alto & lead=31-90d & temp=alta,RES=cambio,4,0.00266,0.02636,0.07346,0.10091,1.373679
+hist=alto & millas=medias & nivel=Azul,RES=cambio,3,0.0051,0.05056,0.07346,0.10087,1.373132
+hist=alto & lead=31-90d,RES=cambio,2,0.01176,0.11672,0.07346,0.100754,1.371548
+hist=alto & millas=sin_millas,RES=cambio,2,0.00464,0.04606,0.07346,0.100738,1.371334
+dia=lun_vie & franja=tarde & temp=baja,RES=cambio,3,0.00472,0.04688,0.07346,0.100683,1.370577
+hist=alto & lead=31-90d & nivel=Azul & temp=baja,RES=cambio,4,0.0023,0.02286,0.07346,0.100612,1.369622
+dia=mar_mie_jue & hist=alto & lead=8-30d & nivel=Azul,RES=cambio,4,0.00276,0.02748,0.07346,0.100437,1.36723
+dia=lun_vie & franja=manana & lead=8-30d,RES=cambio,3,0.00362,0.0361,0.07346,0.100277,1.365056
+dia=mar_mie_jue & hist=alto & temp=alta,RES=noshow,3,0.00222,0.07732,0.02104,0.028712,1.364632
+clase=top & hist=alto & nivel=Azul,RES=cambio,3,0.0025,0.02494,0.07346,0.100241,1.36456
+hist=alto & millas=bajas & temp=baja,RES=cambio,3,0.00296,0.02956,0.07346,0.100135,1.363127
+hist=alto & lead=8-30d & nivel=Azul & temp=baja,RES=cambio,4,0.00256,0.02564,0.07346,0.099844,1.359161
+hist=alto & lead=8-30d & millas=medias & nivel=Azul,RES=cambio,4,0.0023,0.02308,0.07346,0.099653,1.356567
+lead=<=7d,RES=noshow,1,0.0021,0.07372,0.02104,0.028486,1.353905
+clase=top & hist=alto & lead=8-30d,RES=cambio,3,0.00256,0.02576,0.07346,0.099379,1.35283
+hist=alto & lead=31-90d & millas=medias & nivel=Azul,RES=cambio,4,0.00222,0.02236,0.07346,0.099284,1.351544
+hist=alto & millas=bajas & nivel=Azul & temp=baja,RES=cambio,4,0.00272,0.02754,0.07346,0.098765,1.344479
+franja=tarde & lead=<=7d,RES=cambio,2,0.00224,0.02272,0.07346,0.098592,1.342112
+dia=lun_vie & hist=bajo & millas=altas,RES=cambio,3,0.00388,0.03938,0.07346,0.098527,1.341236
+dia=lun_vie & temp=baja,RES=cambio,2,0.01246,0.1265,0.07346,0.098498,1.340839
+franja=tarde & lead=31-90d & millas=altas,RES=cambio,3,0.00334,0.03394,0.07346,0.098409,1.339626
+hist=alto & lead=8-30d & nivel=Azul,RES=cambio,3,0.00648,0.06586,0.07346,0.098391,1.339376
+hist=bajo & lead=8-30d & millas=altas & temp=baja,RES=cambio,4,0.00226,0.02298,0.07346,0.098346,1.338775
+hist=alto & lead=8-30d & temp=alta,RES=noshow,3,0.0024,0.08534,0.02104,0.028123,1.336635
+franja=tarde & hist=alto & lead=8-30d & nivel=Azul,RES=cambio,4,0.00204,0.02078,0.07346,0.098171,1.336391
+dia=finde & hist=alto & nivel=Plata,RES=cambio,3,0.00236,0.02406,0.07346,0.098088,1.335259
+nivel=NoSocio,RES=noshow,1,0.00392,0.14008,0.02104,0.027984,1.330038
+millas=sin_millas & nivel=NoSocio,RES=noshow,2,0.00392,0.14008,0.02104,0.027984,1.330038
+hist=alto & lead=31-90d & millas=altas & nivel=Plata,RES=cambio,4,0.00208,0.02132,0.07346,0.097561,1.328083
+hist=alto & lead=8-30d & nivel=Azul & temp=alta,RES=cambio,4,0.00392,0.04022,0.07346,0.097464,1.326762
+dia=mar_mie_jue & hist=alto,RES=noshow,2,0.00322,0.11546,0.02104,0.027888,1.325496
+dia=finde & hist=alto & nivel=Azul,RES=cambio,3,0.00374,0.03842,0.07346,0.097345,1.325145
+hist=alto & lead=31-90d & nivel=Plata & temp=alta,RES=cambio,4,0.0022,0.0226,0.07346,0.097345,1.325145
+hist=alto & lead=8-30d & millas=bajas,RES=cambio,3,0.00352,0.0362,0.07346,0.097238,1.32368
+clase=light & hist=alto,RES=noshow,2,0.00282,0.1016,0.02104,0.027756,1.319197
+dia=lun_vie & franja=noche & lead=8-30d,RES=cambio,3,0.00202,0.0209,0.07346,0.096651,1.315692
+dia=mar_mie_jue & hist=alto & millas=medias,RES=cambio,3,0.00314,0.03258,0.07346,0.096378,1.311981
+hist=alto & nivel=Azul,RES=cambio,2,0.01366,0.14196,0.07346,0.096224,1.309887
+franja=tarde & lead=31-90d & millas=altas & temp=alta,RES=cambio,4,0.0022,0.02298,0.07346,0.095735,1.303232
+hist=alto & temp=alta,RES=noshow,2,0.00486,0.17756,0.02104,0.027371,1.300904
+franja=manana & hist=alto & lead=8-30d & nivel=Azul,RES=cambio,4,0.00218,0.02288,0.07346,0.09528,1.297029
+hist=alto & lead=8-30d & millas=bajas & nivel=Azul,RES=cambio,4,0.0032,0.0336,0.07346,0.095238,1.296462
+franja=manana & hist=alto & lead=31-90d & temp=alta,RES=cambio,4,0.00232,0.02438,0.07346,0.09516,1.295398
+hist=alto & lead=8-30d & millas=bajas & temp=alta,RES=cambio,4,0.0021,0.02208,0.07346,0.095109,1.2947
+dia=lun_vie & franja=manana & temp=baja,RES=cambio,3,0.00448,0.0472,0.07346,0.094915,1.292067
+dia=lun_vie & hist=alto & nivel=Azul & temp=alta,RES=cambio,4,0.0026,0.02742,0.07346,0.094821,1.290788
+dia=lun_vie & franja=madrugada & temp=baja,RES=cambio,3,0.0022,0.02322,0.07346,0.094746,1.289762
+hist=alto & lead=31-90d & millas=medias,RES=cambio,3,0.00326,0.03446,0.07346,0.094602,1.287809
+dia=mar_mie_jue & hist=alto & lead=31-90d,RES=cambio,3,0.00434,0.04608,0.07346,0.094184,1.282113
+clase=plus & dia=finde & hist=alto,RES=cambio,3,0.0026,0.02764,0.07346,0.094067,1.280514
+dia=finde & hist=alto & lead=31-90d,RES=cambio,3,0.00308,0.0328,0.07346,0.093902,1.27828
+hist=alto & millas=bajas,RES=cambio,2,0.00734,0.0782,0.07346,0.093862,1.277728
+hist=alto,RES=noshow,1,0.00762,0.28362,0.02104,0.026867,1.276946
+dia=finde & millas=altas & temp=alta,RES=cambio,3,0.0043,0.04592,0.07346,0.093641,1.274723
+franja=tarde & lead=8-30d & temp=baja,RES=cambio,3,0.00464,0.04956,0.07346,0.093624,1.274488
+hist=alto & lead=31-90d & temp=alta,RES=cambio,3,0.00694,0.07428,0.07346,0.09343,1.271852
+dia=lun_vie & lead=8-30d,RES=cambio,2,0.01466,0.15706,0.07346,0.09334,1.270625
+hist=alto & lead=31-90d & nivel=Plata,RES=cambio,3,0.00332,0.03558,0.07346,0.093311,1.270227
+dia=lun_vie & franja=tarde & lead=8-30d,RES=cambio,3,0.00658,0.07054,0.07346,0.09328,1.269812
+franja=manana & lead=31-90d & millas=altas,RES=cambio,3,0.00332,0.0356,0.07346,0.093258,1.269513
+lead=31-90d & millas=altas,RES=cambio,2,0.00964,0.10356,0.07346,0.093086,1.267168
+franja=manana & hist=alto & millas=bajas,RES=cambio,3,0.0025,0.02688,0.07346,0.093006,1.266076
+franja=noche & hist=alto & nivel=Azul,RES=cambio,3,0.00248,0.02668,0.07346,0.092954,1.265362
+lead=8-30d & millas=sin_millas,RES=noshow,2,0.00212,0.07964,0.02104,0.02662,1.265199
+hist=alto & millas=bajas,RES=noshow,2,0.00208,0.0782,0.02104,0.026598,1.264186
+hist=alto & lead=8-30d,RES=noshow,2,0.00366,0.13776,0.02104,0.026568,1.262735
+clase=plus & hist=alto & lead=31-90d & nivel=Azul,RES=cambio,4,0.00202,0.0218,0.07346,0.092661,1.261374
+clase=plus & hist=alto & millas=medias,RES=cambio,3,0.0028,0.03028,0.07346,0.09247,1.258784
+hist=alto & nivel=Azul & temp=alta,RES=noshow,3,0.00234,0.08836,0.02104,0.026483,1.258677
+clase=plus & dia=lun_vie & hist=alto,RES=cambio,3,0.00294,0.03188,0.07346,0.092221,1.255388
+franja=tarde & hist=alto & nivel=Azul,RES=cambio,3,0.00428,0.04644,0.07346,0.092162,1.254587
+hist=alto & millas=bajas & nivel=Azul,RES=cambio,3,0.0067,0.07286,0.07346,0.091957,1.251799
+clase=plus & hist=alto & nivel=Plata,RES=cambio,3,0.00292,0.03178,0.07346,0.091882,1.250772
+franja=manana & hist=alto & nivel=Azul,RES=cambio,3,0.00444,0.04848,0.07346,0.091584,1.246721
+millas=sin_millas,RES=noshow,1,0.00434,0.16546,0.02104,0.02623,1.246668
+clase=plus & hist=alto & millas=altas,RES=cambio,3,0.0022,0.02404,0.07346,0.091514,1.245768
+dia=lun_vie & franja=manana,RES=cambio,2,0.00672,0.0736,0.07346,0.091304,1.242912
+dia=mar_mie_jue & hist=alto & nivel=Azul,RES=cambio,3,0.00522,0.05722,0.07346,0.091227,1.241857
+dia=mar_mie_jue & hist=alto & lead=31-90d & temp=alta,RES=cambio,4,0.00282,0.03094,0.07346,0.091144,1.240732
+hist=alto & temp=baja,RES=noshow,2,0.00276,0.10606,0.02104,0.026023,1.236835
+franja=noche & hist=alto & lead=31-90d,RES=cambio,3,0.002,0.02206,0.07346,0.090662,1.234166
+hist=alto & millas=altas,RES=noshow,2,0.00208,0.0802,0.02104,0.025935,1.23266
+lead=<=7d,RES=cambio,1,0.00666,0.07372,0.07346,0.090342,1.22981
+hist=alto & millas=bajas & temp=alta,RES=cambio,3,0.00438,0.04864,0.07346,0.090049,1.225828
+dia=mar_mie_jue & lead=31-90d & millas=altas,RES=cambio,3,0.00378,0.04202,0.07346,0.089957,1.224573
+nivel=NoSocio & temp=alta,RES=noshow,2,0.00228,0.08858,0.02104,0.025739,1.223358
+millas=sin_millas & nivel=NoSocio & temp=alta,RES=noshow,3,0.00228,0.08858,0.02104,0.025739,1.223358
+hist=alto & nivel=NoSocio & temp=alta,RES=cambio,3,0.00226,0.02518,0.07346,0.089754,1.221805
+hist=alto & millas=sin_millas & nivel=NoSocio & temp=alta,RES=cambio,4,0.00226,0.02518,0.07346,0.089754,1.221805
+clase=top & hist=alto & temp=alta,RES=cambio,3,0.00292,0.03262,0.07346,0.089516,1.218563
+hist=alto & lead=31-90d & millas=medias & temp=alta,RES=cambio,4,0.002,0.02238,0.07346,0.089366,1.216519
+hist=alto & nivel=Azul,RES=noshow,2,0.00362,0.14196,0.02104,0.0255,1.211984
+hist=alto & millas=sin_millas & temp=alta,RES=cambio,3,0.00264,0.02968,0.07346,0.088949,1.210847
+dia=finde & hist=alto & nivel=Azul & temp=alta,RES=cambio,4,0.00202,0.02272,0.07346,0.088908,1.210297
+hist=alto & nivel=Azul & temp=alta,RES=cambio,3,0.00784,0.08836,0.07346,0.088728,1.20784
+dia=mar_mie_jue & hist=alto & millas=bajas,RES=cambio,3,0.00276,0.0312,0.07346,0.088462,1.204214
+hist=alto & millas=medias & nivel=Azul & temp=alta,RES=cambio,4,0.00278,0.03148,0.07346,0.08831,1.202151
+dia=mar_mie_jue & franja=noche & lead=8-30d & temp=alta,RES=cambio,4,0.00256,0.029,0.07346,0.088276,1.201686
+dia=lun_vie & hist=bajo & millas=altas & temp=alta,RES=cambio,4,0.00212,0.02402,0.07346,0.08826,1.201467

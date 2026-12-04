@@ -1,0 +1,5 @@
+cabina,evento,AUC,tasa_predicha,tasa_real
+PB,cambio,0.683,0.3579,0.3694
+PB,noshow,0.643,0.0191,0.0204
+T,cambio,0.699,0.0384,0.0392
+T,noshow,0.577,0.0213,0.0215

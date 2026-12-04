@@ -1,0 +1,27 @@
+regla,cabina,evento,condicion,n,OR_diseno,OR_observado,mismo_sentido
+C1,PB,cambio,lead=31-90d,840,2.0,2.41,True
+C3,PB,cambio,lead=<=7d,925,0.6,0.57,True
+C4,PB,cambio,hist=alto,1505,2.2,2.81,True
+C5,PB,cambio,hist=bajo,2348,0.6,0.39,True
+C6,PB,cambio,dia=lun_vie,1720,1.3,1.45,True
+C7,PB,cambio,dia=finde,1458,0.75,0.72,True
+C8,PB,cambio,temp=alta,3369,0.85,0.84,True
+C9,PB,cambio,nivel=Platino,1044,1.3,1.24,True
+C10,PB,cambio,temp=baja & lead=31-90d,308,1.5,3.19,True
+C11,T,cambio,lead=>90d,1379,2.2,2.41,True
+C12,T,cambio,hist=alto,12676,2.5,3.51,True
+C13,T,cambio,hist=bajo,19068,0.6,0.35,True
+C14,T,cambio,clase=top,8938,1.4,1.5,True
+C15,T,cambio,clase=light,17832,0.7,0.62,True
+C16,T,cambio,dia=lun_vie,14290,1.25,1.29,True
+C17,T,cambio,temp=alta,27958,0.8,0.76,True
+C18,T,cambio,temp=baja & lead=>90d,539,1.5,3.77,True
+N1,*,noshow,franja=madrugada,7391,2.0,2.2,True
+N2,*,noshow,lead=<=7d,3686,1.5,1.4,True
+N3,*,noshow,nivel=NoSocio,7004,1.4,1.42,True
+N4,*,noshow,nivel=Oro,1855,0.7,0.73,True
+N5,*,noshow,nivel=Platino,1044,0.7,1.0,False
+N6,*,noshow,temp=alta,31327,1.2,1.08,True
+N7,*,noshow,dia=finde,13578,0.8,0.73,True
+N8,*,noshow,hist=alto,14181,1.5,1.45,True
+N9,*,noshow,franja=madrugada & nivel=NoSocio,1022,1.5,3.59,True

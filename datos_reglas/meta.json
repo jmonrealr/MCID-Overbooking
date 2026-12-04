@@ -1,0 +1,76 @@
+{
+  "config": {
+    "n_reservas": 50000,
+    "n_vuelos": null,
+    "seed": 2026,
+    "inicio": "2024-01-01",
+    "dias": 730,
+    "meses_alta": [
+      1,
+      3,
+      4,
+      6,
+      7,
+      8,
+      12
+    ],
+    "carga_alta": [
+      0.93,
+      1.04
+    ],
+    "carga_baja": [
+      0.78,
+      0.98
+    ],
+    "objetivo": {
+      "PB": {
+        "cambio": 0.35,
+        "noshow": 0.02
+      },
+      "T": {
+        "cambio": 0.04,
+        "noshow": 0.02
+      }
+    },
+    "sigma_ruido": 0.35,
+    "prob_cambio_ant24": 0.8
+  },
+  "validacion": {
+    "n_reservas": 50000,
+    "n_vuelos": 200,
+    "ok_minimos": true,
+    "tasas": {
+      "PB_cambio": {
+        "observada": 0.3578,
+        "objetivo": 0.35,
+        "dentro_3se": true
+      },
+      "PB_noshow": {
+        "observada": 0.0194,
+        "objetivo": 0.02,
+        "dentro_3se": true
+      },
+      "T_cambio": {
+        "observada": 0.0392,
+        "objetivo": 0.04,
+        "dentro_3se": true
+      },
+      "T_noshow": {
+        "observada": 0.0212,
+        "objetivo": 0.02,
+        "dentro_3se": true
+      }
+    },
+    "socios_pct": 86.0,
+    "oro_por_clase": {
+      "PB-plus": 0.794,
+      "PB-top": 0.206
+    },
+    "platino_por_clase": {
+      "PB-top": 0.825,
+      "PB-plus": 0.175
+    },
+    "asientos_por_vuelo_medio": 250.0,
+    "multa_cobrada_media_turista_cambio": 307.94
+  }
+}

@@ -1,0 +1,27 @@
+id,cabina,evento,condicion,multiplicador_odds
+C1,PB,cambio,lead=31-90d,2.0
+C3,PB,cambio,lead=<=7d,0.6
+C4,PB,cambio,hist=alto,2.2
+C5,PB,cambio,hist=bajo,0.6
+C6,PB,cambio,dia=lun_vie,1.3
+C7,PB,cambio,dia=finde,0.75
+C8,PB,cambio,temp=alta,0.85
+C9,PB,cambio,nivel=Platino,1.3
+C10,PB,cambio,temp=baja & lead=31-90d,1.5
+C11,T,cambio,lead=>90d,2.2
+C12,T,cambio,hist=alto,2.5
+C13,T,cambio,hist=bajo,0.6
+C14,T,cambio,clase=top,1.4
+C15,T,cambio,clase=light,0.7
+C16,T,cambio,dia=lun_vie,1.25
+C17,T,cambio,temp=alta,0.8
+C18,T,cambio,temp=baja & lead=>90d,1.5
+N1,*,noshow,franja=madrugada,2.0
+N2,*,noshow,lead=<=7d,1.5
+N3,*,noshow,nivel=NoSocio,1.4
+N4,*,noshow,nivel=Oro,0.7
+N5,*,noshow,nivel=Platino,0.7
+N6,*,noshow,temp=alta,1.2
+N7,*,noshow,dia=finde,0.8
+N8,*,noshow,hist=alto,1.5
+N9,*,noshow,franja=madrugada & nivel=NoSocio,1.5
